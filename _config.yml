@@ -1,13 +1,36 @@
-title: John Doe # your name (or website title) here
-logo: "/images/logo.png?raw=true" # your photo (or logo) here
-description: > # your text below (remove <br> elements if you don't need line breaks)
-  First description 
-  <br><br>
-  Second description 
-  <br><br>
-  <a href="https://www.linkedin.com/in/example/">View My LinkedIn Profile</a> 
-  
+title: Damien Habets
+tagline: "Senior Data Engineer & Cloud Platform Engineer"
+description: >-
+  Data & Cloud Platform Engineer senior, 7 ans d'expérience. Conception, mise en
+  production et optimisation de plateformes data et cloud sur AWS, Azure et
+  Databricks.
+author: Damien Habets
+lang: fr-FR
+location: Paris, France
+email: damien.habets7@gmail.com
+linkedin: https://www.linkedin.com/in/damien-habets-75a440172/
+github_url: https://github.com/habetsdamien
+
+logo: "/images/logo.svg"
+
+url: "https://habetsdamien.github.io"
+baseurl: "/portfolio"
+
 remote_theme: pages-themes/minimal@v0.2.0
 plugins:
-- jekyll-remote-theme
-google_analytics: UA-000000-0 # your Google Analytics tracking ID here
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+show_downloads: false
+
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
