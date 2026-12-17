@@ -48,7 +48,7 @@ J'interviens comme **référent technique** : choix d'architecture, industrialis
 
 **Ce que j'apporte :**
 
-- Des plateformes data et cloud pensées pour la production, pas seulement pour la démonstration.
+- Des plateformes data et cloud pensées pour la production.
 - Une culture FinOps et SRE : coûts maîtrisés, supervision, alerting et SLA.
 - Un rôle de référent technique : mentorat, formation, avant-vente et recrutement.
 
