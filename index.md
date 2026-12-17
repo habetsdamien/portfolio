@@ -17,6 +17,15 @@ title: "Senior Data Engineer & Cloud Platform Engineer"
   </div>
 </div>
 
+<h2 id="realisations" class="first">Réalisations</h2>
+
+<ul>
+  <li><strong>JO 2024 · France Télévisions</strong> — Cadrage et réalisation complète du projet de transcription et traduction des interviews sportives de Nelson Monfort, avec accès direct à l'extrait vidéo pour les documentalistes.</li>
+  <li><strong>Airbus · FinOps</strong> — Dashboard d'identification des spikes des plus gros consommateurs de la plateforme (encore utilisé aujourd'hui), puis accompagnement de Skywise dans la réduction des gaspillages : <strong>1 M$ économisé en 2026</strong>.</li>
+  <li><strong>Media Cloud AI</strong> — Administration complète de la plateforme (utilisateurs, SLA, monitoring) : sous-titrage automatique et chapitrage en production.</li>
+  <li><strong>IB2 · AVEVA PI System</strong> — Administration complète de la plateforme temps réel, qui permet aux ingénieurs procédés de suivre l'usine de bauxite en Chine.</li>
+</ul>
+
 <div class="metrics">
   <div class="metric">
     <span class="metric-value">90 k$</span>
