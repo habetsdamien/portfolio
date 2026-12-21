@@ -114,7 +114,7 @@ translation_lang: fr
     <span class="period">March – Sept. 2026 · 6 months</span>
   </div>
   <ul>
-    <li>Analyzed cloud costs and drove optimizations with PySpark and SQL: $90k/month of savings generated during the mission, about $1.1M annualized.</li>
+    <li>Analyzed cloud costs and drove optimizations with PySpark and SQL: $92k/month of savings generated during the mission, $1.1M annualized.</li>
     <li>Supported 10 project managers in implementing optimizations and realizing the savings.</li>
     <li>Mentored 3 junior Data Engineers: code reviews, best practices and skills growth.</li>
     <li>Financial dashboards for leadership and technical dashboards for developers, built with SQL and Contour.</li>

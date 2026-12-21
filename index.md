@@ -22,7 +22,7 @@ translation_lang: en
 <div class="metrics">
   <article class="metric">
     <p class="metric-kicker">Airbus</p>
-    <span class="metric-value">≈ 1,1 M$</span>
+    <span class="metric-value">1,1 M$</span>
     <span class="metric-label">économisés par an</span>
     <span class="metric-detail">Objectif : Faire des économies sur Skywise sans ralentir les équipes.</span>
     <span class="metric-detail">Pour qui : la direction IT et les équipes projet.</span>
@@ -111,7 +111,7 @@ translation_lang: en
     <span class="period">Mars – Sept. 2026 · 6 mois</span>
   </div>
   <ul>
-    <li>Analyse des coûts cloud et pilotage des optimisations avec PySpark et SQL : 90 k$/mois d'économies générées sur la mission, soit environ 1,1 M$ annualisés.</li>
+    <li>Analyse des coûts cloud et pilotage des optimisations avec PySpark et SQL : 92 k$/mois d'économies générées sur la mission, soit 1,1 M$ annualisés.</li>
     <li>Accompagnement de 10 responsables de projets dans la mise en œuvre des optimisations et la réalisation des gains.</li>
     <li>Encadrement de 3 Data Engineers juniors : revues de code, bonnes pratiques et montée en compétence.</li>
     <li>Dashboards financiers pour la direction et techniques pour les développeurs avec SQL et Contour.</li>

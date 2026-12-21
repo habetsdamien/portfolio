@@ -20,7 +20,7 @@ Senior Data Engineer & Cloud Engineer avec **7 ans d'expérience** en ingénieri
 <div class="metrics">
   <article class="metric">
     <p class="metric-kicker">Airbus</p>
-    <span class="metric-value">≈ 1,1 M$</span>
+    <span class="metric-value">1,1 M$</span>
     <span class="metric-label">économisés par an</span>
     <span class="metric-detail">Objectif : Faire des économies sans ralentir les équipes.</span>
     <span class="metric-detail">Pour qui : la direction et les équipes projet, qui repartent avec les bons réflexes FinOps.</span>
@@ -138,7 +138,7 @@ Senior Data Engineer & Cloud Engineer avec **7 ans d'expérience** en ingénieri
     <span class="period">Mars – Septembre 2026</span>
   </div>
   <ul>
-    <li>Analyser les coûts cloud et piloter les optimisations avec PySpark et SQL : 90 k$/mois d'économies générées sur la mission, soit environ 1,1 M$ annualisés.</li>
+    <li>Analyser les coûts cloud et piloter les optimisations avec PySpark et SQL : 92 k$/mois d'économies générées sur la mission, soit 1,1 M$ annualisés.</li>
     <li>Accompagner 10 responsables de projets dans la mise en œuvre des optimisations et la réalisation des gains.</li>
     <li>Encadrer 3 Data Engineers juniors (équipe de 10) : revues de code, bonnes pratiques et montée en compétence.</li>
     <li>Déployer des dashboards financiers pour la direction et techniques pour les développeurs avec SQL et Contour.</li>
