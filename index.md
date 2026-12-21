@@ -1,13 +1,15 @@
 ---
 layout: default
 title: "Senior Data Engineer & Cloud Engineer"
+translation: /en/
+translation_lang: en
 ---
 
 <h2 id="profil" class="first">Profil</h2>
 
 <div class="hero" id="profil">
   <p class="lead">
-    Data & Cloud Platform Engineer senior avec 7 ans d'expérience en ingénierie logicielle et data, dont 4 en data engineering. Je conçois des data plateformes. Au service de mon client je les mets en production avec un souci constant de fiabilité et de maîtrise des coûts. Référent technique sur l'architecture et l'industrialisation, j'accompagne aussi les équipes par le mentorat et la formation. Je recherche un rôle de référent technique sur des plateformes data à forts enjeux.
+    Senior Data Engineer & Cloud Engineer avec 7 ans d'expérience en ingénierie logicielle, cloud et data, dont 4 ans chez MP Data. Je conçois des plateformes data et cloud et les mets en production pour mes clients, avec un souci constant de fiabilité et de maîtrise des coûts. Référent technique sur l'architecture et l'industrialisation, j'accompagne aussi les équipes par le mentorat et la formation. Je recherche un rôle de référent technique (Tech Lead) sur des plateformes data à forts enjeux.
   </p>
   <div class="hero-actions">
     <a class="btn btn-primary" href="{{ '/cv/' | relative_url }}">Voir le CV complet</a>
@@ -15,16 +17,16 @@ title: "Senior Data Engineer & Cloud Engineer"
   </div>
 </div>
 
-<h2 id="resultats" class="first">Mes Projets en Chiffres</h2>
+<h2 id="resultats" class="first">Projets en chiffres</h2>
 
 <div class="metrics">
   <article class="metric">
     <p class="metric-kicker">Airbus</p>
-    <span class="metric-value">1,1 M$</span>
+    <span class="metric-value">≈ 1,1 M$</span>
     <span class="metric-label">économisés par an</span>
-    <span class="metric-detail">Objectif : Faire des économies sur Skywise.</span>
+    <span class="metric-detail">Objectif : Faire des économies sur Skywise sans ralentir les équipes.</span>
     <span class="metric-detail">Pour qui : la direction IT et les équipes projet.</span>
-    <span class="metric-detail">Expertise : Skywise</span>
+    <span class="metric-detail">Expertise : FinOps sur Skywise</span>
   </article>
   <article class="metric">
     <p class="metric-kicker">IB2 Bauxite</p>
@@ -35,7 +37,7 @@ title: "Senior Data Engineer & Cloud Engineer"
     <span class="metric-detail">Expertise : PI System</span>
   </article>
   <article class="metric">
-    <p class="metric-kicker">Jeux Olympiques 2024</p>
+    <p class="metric-kicker">France Télévisions · JO 2024</p>
     <span class="metric-value">750 heures/mois</span>
     <span class="metric-label">de sous-titrage générées</span>
     <span class="metric-detail">Objectif : Faciliter la recherche dans les interviews sportives.</span>
@@ -43,7 +45,7 @@ title: "Senior Data Engineer & Cloud Engineer"
     <span class="metric-detail">Expertise : AWS</span>
   </article>
   <article class="metric">
-    <p class="metric-kicker">Media Cloud AI</p>
+    <p class="metric-kicker">France Télévisions · Media Cloud AI</p>
     <span class="metric-value">1 000 workflows IA/jour</span>
     <span class="metric-label">traités en production</span>
     <span class="metric-detail">Objectif : Enrichir les programmes avec de l'IA. (vignettes, segmentation, ...)</span>
@@ -51,7 +53,7 @@ title: "Senior Data Engineer & Cloud Engineer"
     <span class="metric-detail">Expertise : Kubernetes</span>
   </article>
   <article class="metric">
-    <p class="metric-kicker">France Télévisions</p>
+    <p class="metric-kicker">France Télévisions · Perfect Memory</p>
     <span class="metric-value">1 pétaoctet</span>
     <span class="metric-label">de contenus TV traités</span>
     <span class="metric-detail">Objectif : Répertorier tous les programmes TV dans Perfect Memory.</span>
@@ -87,7 +89,7 @@ title: "Senior Data Engineer & Cloud Engineer"
     <span class="period">Sept. 2026 – aujourd'hui</span>
   </div>
   <ul>
-    <li>Remise en service du pipeline d'ingestion temps réel (OPC UA via Edge Data Store vers PI Data Archive) : fréquences d'acquisition, filtrage anti-bruit, compression/déviation et typage des grandeurs physiques.</li>
+    <li>Remise en service du pipeline d'ingestion temps réel des 1 600 capteurs (OPC UA via Edge Data Store vers PI Data Archive) : fréquences d'acquisition, filtrage anti-bruit, compression/déviation et typage des grandeurs physiques.</li>
     <li>Modélisation de l'usine de raffinage dans Asset Framework, conception des vues PI Vision et du reporting quotidien de KPI exporté via webhook Teams.</li>
     <li>Health monitoring de la plateforme couplée Chine–Europe et gestion des accès utilisateurs.</li>
   </ul>
@@ -109,7 +111,7 @@ title: "Senior Data Engineer & Cloud Engineer"
     <span class="period">Mars – Sept. 2026 · 6 mois</span>
   </div>
   <ul>
-    <li>Analyse des coûts cloud et pilotage des optimisations avec PySpark et SQL : 90 k$/mois d'économies, soit plus de 1,1 M$ annualisés.</li>
+    <li>Analyse des coûts cloud et pilotage des optimisations avec PySpark et SQL : 90 k$/mois d'économies générées sur la mission, soit environ 1,1 M$ annualisés.</li>
     <li>Accompagnement de 10 responsables de projets dans la mise en œuvre des optimisations et la réalisation des gains.</li>
     <li>Encadrement de 3 Data Engineers juniors : revues de code, bonnes pratiques et montée en compétence.</li>
     <li>Dashboards financiers pour la direction et techniques pour les développeurs avec SQL et Contour.</li>
@@ -152,32 +154,6 @@ title: "Senior Data Engineer & Cloud Engineer"
 <article class="mission">
   <div class="mission-head">
     <div>
-      <h4>France Télévisions · Media Cloud AI</h4>
-      <p class="mission-subtitle">Plateforme IA en production · SRE / DevOps / Data</p>
-    </div>
-    <span class="period">Janv. 2023 – Déc. 2024</span>
-  </div>
-  <ul>
-    <li>Responsable de la production de Media Cloud AI : 1 000 workflows/jour et 100 utilisateurs.</li>
-    <li>Maîtrise des coûts cloud AWS (Terraform, EKS, GPU T4) via auto-scaling EC2, lifecycle policies S3, centralisation des logs (Fluent Bit / Elasticsearch), monitoring CloudWatch et sécurisation des secrets (Vault).</li>
-    <li>Migration du cluster Kubernetes on-premise vers AWS EKS en 3 mois, sans interruption de service : 10 nœuds, 30 microservices et de nombreuses bases de données.</li>
-    <li>Transcription et traduction des interviews sportives des JO 2024, soit 25 h de sous-titrage générées par jour, avec un résultat en 5 minutes maximum pour des interviews de 20 à 40 minutes.</li>
-    <li>Traitement de 1 pétaoctet de contenus TV pour Perfect Memory avec AWS Lambda et S3, en ingestion idempotente.</li>
-  </ul>
-  <p class="tags">
-    <span class="tag">AWS</span>
-    <span class="tag">EKS</span>
-    <span class="tag">Kubernetes</span>
-    <span class="tag">Terraform</span>
-    <span class="tag">Vault</span>
-    <span class="tag">GPU T4</span>
-    <span class="tag">SRE</span>
-  </p>
-</article>
-
-<article class="mission">
-  <div class="mission-head">
-    <div>
       <h4>Urbasolar · Streaming temps réel</h4>
       <p class="mission-subtitle">Données de capteurs solaires · Databricks</p>
     </div>
@@ -195,6 +171,34 @@ title: "Senior Data Engineer & Cloud Engineer"
     <span class="tag">FastAPI</span>
     <span class="tag">Terraform</span>
     <span class="tag">Grafana</span>
+  </p>
+</article>
+
+<article class="mission">
+  <div class="mission-head">
+    <div>
+      <h4>France Télévisions · Media Cloud AI</h4>
+      <p class="mission-subtitle">Plateforme IA en production · SRE / DevOps / Data</p>
+    </div>
+    <span class="period">Janv. 2023 – Déc. 2024</span>
+  </div>
+  <ul>
+    <li>Responsable de la production de Media Cloud AI : 1 000 workflows/jour et 100 utilisateurs.</li>
+    <li>Maîtrise des coûts cloud AWS (Terraform, EKS, GPU T4) via auto-scaling EC2, lifecycle policies S3, centralisation des logs (Fluent Bit / Elasticsearch), monitoring CloudWatch et sécurisation des secrets (Vault).</li>
+    <li>Migration du cluster Kubernetes on-premise vers AWS EKS en 3 mois, sans interruption de service : 10 nœuds, 30 microservices et de nombreuses bases de données.</li>
+    <li>Automatisation du déploiement des nœuds Kubernetes avec AWX et Ansible.</li>
+    <li>Transcription et traduction des interviews sportives des JO 2024, soit 25 h de sous-titrage générées par jour, avec un résultat en 5 minutes maximum pour des interviews de 20 à 40 minutes.</li>
+    <li>Traitement de 1 pétaoctet de contenus TV pour Perfect Memory avec AWS Lambda et S3, en ingestion idempotente.</li>
+  </ul>
+  <p class="tags">
+    <span class="tag">AWS</span>
+    <span class="tag">EKS</span>
+    <span class="tag">Kubernetes</span>
+    <span class="tag">Terraform</span>
+    <span class="tag">Ansible / AWX</span>
+    <span class="tag">Vault</span>
+    <span class="tag">GPU T4</span>
+    <span class="tag">SRE</span>
   </p>
 </article>
 
@@ -224,11 +228,11 @@ title: "Senior Data Engineer & Cloud Engineer"
 <div class="skills">
   <div class="skill-card">
     <h3>1. Data engineering</h3>
-    <p>Python, SQL, PySpark / Spark, Spark UI, Polars, ETL, streaming, Data Model, Star Schema, architecture médaillon, ingestion idempotente.</p>
+    <p>Python, SQL, PySpark / Spark, Polars, ETL, streaming, modélisation de données (Star Schema), architecture médaillon, ingestion idempotente.</p>
   </div>
   <div class="skill-card">
     <h3>2. Cloud & infrastructure</h3>
-    <p>AWS (Glue, Lambda, S3, EKS, EC2, CloudWatch), Azure (IoT Hub, Azure Data Explorer, Functions, Managed Grafana), Terraform, Kubernetes, Docker, Ansible, AWX, HashiCorp Vault, GPU T4.</p>
+    <p>AWS (Glue, Lambda, S3, EKS, EC2, CloudWatch), Azure (IoT Hub, Azure Data Explorer, Functions, Managed Grafana), Terraform, Kubernetes, Docker, Ansible, AWX, HashiCorp Vault.</p>
   </div>
   <div class="skill-card">
     <h3>3. Plateformes data</h3>
@@ -240,7 +244,7 @@ title: "Senior Data Engineer & Cloud Engineer"
   </div>
   <div class="skill-card">
     <h3>5. Production & qualité</h3>
-    <p>CI/CD (GitLab CI, GitHub Actions, Bitbucket), tests unitaires et d'intégration, supervision, alerting, SLA, FinOps, optimisation des coûts cloud.</p>
+    <p>CI/CD (GitLab CI, GitHub Actions, Bitbucket), tests unitaires et d'intégration, supervision, alerting, centralisation des logs (Fluent Bit / Elasticsearch), SLA, FinOps, optimisation des coûts cloud.</p>
   </div>
   <div class="skill-card">
     <h3>6. Langues</h3>
@@ -253,7 +257,7 @@ title: "Senior Data Engineer & Cloud Engineer"
 <div class="leadership-grid">
   <div class="leadership-item">
     <h3>1. Mentorat & formation</h3>
-    <p>Encadrement de 3 Data Engineers juniors, formation de 2 collaborateurs et création d'une formation interne « Software Engineer » pour 100 consultants.</p>
+    <p>Création d'une formation interne « Software Engineer » pour 100 consultants, formation de 2 collaborateurs et encadrement de Data Engineers juniors (3 chez Airbus).</p>
   </div>
   <div class="leadership-item">
     <h3>2. Avant-vente</h3>
@@ -261,7 +265,7 @@ title: "Senior Data Engineer & Cloud Engineer"
   </div>
   <div class="leadership-item">
     <h3>3. Recrutement</h3>
-    <p>4 entretiens techniques menés au nom de la Direction technique : 2 embauches et 2 refus.</p>
+    <p>4 entretiens techniques menés au nom de la Direction technique, dont 2 ont abouti à une embauche.</p>
   </div>
   <div class="leadership-item">
     <h3>4. Pilotage d'équipe</h3>
@@ -281,11 +285,7 @@ title: "Senior Data Engineer & Cloud Engineer"
       </li>
       <li>
         <strong>Classe préparatoire MP, Fénelon Sainte-Marie</strong>
-        <span>2014 – 2016 · Paris</span>
-      </li>
-      <li>
-        <strong>Baccalauréat S, option mathématiques, mention Très bien</strong>
-        <span>2014 · Lycée Notre-Dame Les Oiseaux, Verneuil-sur-Seine</span>
+        <span>2014 – 2016 · Paris · après un baccalauréat S, mention Très bien</span>
       </li>
     </ul>
   </div>
@@ -316,7 +316,7 @@ title: "Senior Data Engineer & Cloud Engineer"
 
 <div class="contact-card">
   <h3>Parlons de vos enjeux data et cloud.</h3>
-  <p>Ouvert aux opportunités de Senior Data Engineer / Tech Lead.</p>
+  <p>Ouvert aux opportunités de Senior Data Engineer & Cloud Engineer, en rôle de référent technique (Tech Lead).</p>
   <div class="contact-grid">
     <a href="mailto:{{ site.email }}">
       <span>Email</span>

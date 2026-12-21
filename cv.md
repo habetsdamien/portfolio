@@ -13,14 +13,14 @@ permalink: /cv/
 
 <h2 class="first">Profil</h2>
 
-Data & Cloud Platform Engineer senior avec **7 ans d'expérience** en ingénierie logicielle et data, dont **4 ans chez MP Data**. Spécialisé dans la conception, la mise en production et l'optimisation (fiabilité, coûts) de plateformes data et cloud, de l'architecture au run, je recherche un poste opérationnel et de référent technique axé sur l'industrialisation et la création de valeur.
+Senior Data Engineer & Cloud Engineer avec **7 ans d'expérience** en ingénierie logicielle, cloud et data, dont **4 ans chez MP Data**. Spécialisé dans la conception, la mise en production et l'optimisation (fiabilité, coûts) de plateformes data et cloud, de l'architecture au run, je recherche un poste opérationnel et de référent technique (Tech Lead) axé sur l'industrialisation et la création de valeur.
 
 **Recruteur et formateur interne auprès de 100 consultants**, j'interviens sur l'ensemble du cycle : cadrage, architecture, développement, industrialisation, supervision et transmission.
 
 <div class="metrics">
   <article class="metric">
     <p class="metric-kicker">Airbus</p>
-    <span class="metric-value">1,1 M$</span>
+    <span class="metric-value">≈ 1,1 M$</span>
     <span class="metric-label">économisés par an</span>
     <span class="metric-detail">Objectif : Faire des économies sans ralentir les équipes.</span>
     <span class="metric-detail">Pour qui : la direction et les équipes projet, qui repartent avec les bons réflexes FinOps.</span>
@@ -35,7 +35,7 @@ Data & Cloud Platform Engineer senior avec **7 ans d'expérience** en ingénieri
     <span class="metric-expertise">Expertise : Data engineering temps réel</span>
   </article>
   <article class="metric">
-    <p class="metric-kicker">Jeux Olympiques 2024</p>
+    <p class="metric-kicker">France Télévisions · JO 2024</p>
     <span class="metric-value">750 heures/mois</span>
     <span class="metric-label">de sous-titrage générées</span>
     <span class="metric-detail">Objectif : Faciliter la recherche dans les interviews sportives.</span>
@@ -43,7 +43,7 @@ Data & Cloud Platform Engineer senior avec **7 ans d'expérience** en ingénieri
     <span class="metric-expertise">Expertise : IA & recherche vidéo</span>
   </article>
   <article class="metric">
-    <p class="metric-kicker">Media Cloud AI</p>
+    <p class="metric-kicker">France Télévisions · Media Cloud AI</p>
     <span class="metric-value">1 000 workflows IA/jour</span>
     <span class="metric-label">traités en production</span>
     <span class="metric-detail">Objectif : Enrichir les programmes avec de l'IA. (vignettes, segmentation, ...)</span>
@@ -73,11 +73,11 @@ Data & Cloud Platform Engineer senior avec **7 ans d'expérience** en ingénieri
 <div class="skills">
   <div class="skill-card">
     <h3>Data engineering</h3>
-    <p>Python, SQL, PySpark / Spark, Spark UI, Polars, ETL, streaming, Data Model, Star Schema, architecture médaillon, ingestion idempotente.</p>
+    <p>Python, SQL, PySpark / Spark, Polars, ETL, streaming, modélisation de données (Star Schema), architecture médaillon, ingestion idempotente.</p>
   </div>
   <div class="skill-card">
     <h3>Cloud & infrastructure</h3>
-    <p>AWS (Glue, Lambda, S3, EKS, EC2, CloudWatch), Azure (IoT Hub, Azure Data Explorer, Functions, Managed Grafana), Terraform, Kubernetes, Docker, Ansible, AWX, HashiCorp Vault, GPU T4.</p>
+    <p>AWS (Glue, Lambda, S3, EKS, EC2, CloudWatch), Azure (IoT Hub, Azure Data Explorer, Functions, Managed Grafana), Terraform, Kubernetes, Docker, Ansible, AWX, HashiCorp Vault.</p>
   </div>
   <div class="skill-card">
     <h3>Plateformes data</h3>
@@ -89,7 +89,7 @@ Data & Cloud Platform Engineer senior avec **7 ans d'expérience** en ingénieri
   </div>
   <div class="skill-card">
     <h3>Production & qualité</h3>
-    <p>CI/CD (GitLab CI, GitHub Actions, Bitbucket), tests unitaires et d'intégration, supervision, alerting, SLA, FinOps, optimisation des coûts cloud.</p>
+    <p>CI/CD (GitLab CI, GitHub Actions, Bitbucket), tests unitaires et d'intégration, supervision, alerting, centralisation des logs (Fluent Bit / Elasticsearch), SLA, FinOps, optimisation des coûts cloud.</p>
   </div>
   <div class="skill-card">
     <h3>Langues</h3>
@@ -116,7 +116,7 @@ Data & Cloud Platform Engineer senior avec **7 ans d'expérience** en ingénieri
     <span class="period">Septembre 2026 – aujourd'hui</span>
   </div>
   <ul>
-    <li>Remettre en service le pipeline d'ingestion temps réel (OPC UA via Edge Data Store vers PI Data Archive) : configuration des fréquences d'acquisition, filtrage anti-bruit, compression/déviation et typage des grandeurs physiques (continues vs discrètes).</li>
+    <li>Remettre en service le pipeline d'ingestion temps réel des 1 600 capteurs (OPC UA via Edge Data Store vers PI Data Archive) : configuration des fréquences d'acquisition, filtrage anti-bruit, compression/déviation et typage des grandeurs physiques (continues vs discrètes).</li>
     <li>Modéliser l'usine de raffinage dans Asset Framework (templatisation des Assets et calculs d'analyses) et concevoir les vues PI Vision ainsi que le reporting quotidien de KPI exporté via webhook Teams.</li>
     <li>Assurer le health monitoring de la plateforme couplée (flux Chine–Europe) et gérer les accès utilisateurs.</li>
   </ul>
@@ -138,7 +138,7 @@ Data & Cloud Platform Engineer senior avec **7 ans d'expérience** en ingénieri
     <span class="period">Mars – Septembre 2026</span>
   </div>
   <ul>
-    <li>Analyser les coûts cloud et piloter les optimisations avec PySpark et SQL : 90 k$/mois d'économies générées sur la mission, soit plus de 1,1 M$ annualisés.</li>
+    <li>Analyser les coûts cloud et piloter les optimisations avec PySpark et SQL : 90 k$/mois d'économies générées sur la mission, soit environ 1,1 M$ annualisés.</li>
     <li>Accompagner 10 responsables de projets dans la mise en œuvre des optimisations et la réalisation des gains.</li>
     <li>Encadrer 3 Data Engineers juniors (équipe de 10) : revues de code, bonnes pratiques et montée en compétence.</li>
     <li>Déployer des dashboards financiers pour la direction et techniques pour les développeurs avec SQL et Contour.</li>
@@ -253,7 +253,7 @@ Data & Cloud Platform Engineer senior avec **7 ans d'expérience** en ingénieri
 <div class="leadership-grid">
   <div class="leadership-item">
     <h3>Mentorat et formation</h3>
-    <p>Encadrement de 3 Data Engineers juniors, formation de 2 collaborateurs et création d'une formation interne « Software Engineer » pour 100 consultants, du junior au senior, avec plusieurs mois de préparation.</p>
+    <p>Création d'une formation interne « Software Engineer » pour 100 consultants, du junior au senior, avec plusieurs mois de préparation. Formation de 2 collaborateurs et encadrement de Data Engineers juniors (3 chez Airbus).</p>
   </div>
   <div class="leadership-item">
     <h3>Avant-vente</h3>
@@ -261,7 +261,7 @@ Data & Cloud Platform Engineer senior avec **7 ans d'expérience** en ingénieri
   </div>
   <div class="leadership-item">
     <h3>Recrutement</h3>
-    <p>4 entretiens techniques menés au nom de la Direction technique : 2 embauches et 2 refus.</p>
+    <p>4 entretiens techniques menés au nom de la Direction technique, dont 2 ont abouti à une embauche.</p>
   </div>
   <div class="leadership-item">
     <h3>Pilotage d'équipe</h3>
@@ -281,11 +281,7 @@ Data & Cloud Platform Engineer senior avec **7 ans d'expérience** en ingénieri
       </li>
       <li>
         <strong>Classe préparatoire MP, Fénelon Sainte-Marie</strong>
-        <span>2014 – 2016 · Paris</span>
-      </li>
-      <li>
-        <strong>Baccalauréat S, option mathématiques, mention Très bien</strong>
-        <span>2014 · Lycée Notre-Dame Les Oiseaux, Verneuil-sur-Seine</span>
+        <span>2014 – 2016 · Paris · après un baccalauréat S, mention Très bien</span>
       </li>
     </ul>
   </div>
@@ -321,7 +317,7 @@ Data & Cloud Platform Engineer senior avec **7 ans d'expérience** en ingénieri
 
 <div class="contact-card">
   <h3>Parlons de vos enjeux data et cloud.</h3>
-  <p>Ouvert aux opportunités de Senior Data Engineer / Tech Lead.</p>
+  <p>Ouvert aux opportunités de Senior Data Engineer & Cloud Engineer, en rôle de référent technique (Tech Lead).</p>
   <div class="contact-grid">
     <a href="mailto:{{ site.email }}">
       <span>Email</span>
