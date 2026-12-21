@@ -56,7 +56,7 @@ Data & Cloud Platform Engineer senior avec **7 ans d'expérience** en ingénieri
   <article class="metric">
     <p class="metric-kicker">Zydus · Lakehouse AWS</p>
     <span class="metric-value">5 <span class="metric-unit">sources/jour</span></span>
-    <span class="metric-label">ingérées pour ~200 $/mois d'infrastructure</span>
+    <span class="metric-label">ingérées pour 200 $/mois d'infrastructure</span>
     <span class="metric-detail">API, PostgreSQL, SQLite, Excel, SFTP · 100 % Terraform</span>
     <span class="metric-impact">Pour les équipes métier, avec une facture cloud maîtrisée.</span>
   </article>

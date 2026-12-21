@@ -19,8 +19,6 @@ title: "Senior Data Engineer & Cloud Platform Engineer"
 
 <h2 id="resultats" class="first">Réalisations &amp; résultats nets</h2>
 
-<p class="section-intro">Des résultats mesurés en production, et ce qu'ils changent concrètement pour les équipes.</p>
-
 <div class="metrics">
   <article class="metric">
     <p class="metric-kicker">Airbus · FinOps</p>
@@ -37,18 +35,18 @@ title: "Senior Data Engineer & Cloud Platform Engineer"
     <span class="metric-impact">Pour les ingénieurs procédés, le responsable de production et le comité de direction.</span>
   </article>
   <article class="metric">
+    <p class="metric-kicker">France Télévisions · Jeux Olympiques 2024</p>
+    <span class="metric-value">750 <span class="metric-unit">heures/mois</span></span>
+    <span class="metric-label">de sous-titrage générées</span>
+    <span class="metric-detail">25 h/jour · 1 500 minutes/jour · interviews transcrites en moins de 5 minutes</span>
+    <span class="metric-impact">Pour les documentalistes et les journalistes, avec l'extrait vidéo accessible directement.</span>
+  </article>
+  <article class="metric">
     <p class="metric-kicker">France Télévisions · Media Cloud AI</p>
     <span class="metric-value">1 000 <span class="metric-unit">workflows IA/jour</span></span>
     <span class="metric-label">traités en production</span>
     <span class="metric-detail">100 utilisateurs · plateforme IA de France Télévisions</span>
     <span class="metric-impact">Pour les journalistes et documentalistes, dont le sous-titrage des JO 2024.</span>
-  </article>
-  <article class="metric">
-    <p class="metric-kicker">France Télévisions · JO 2024</p>
-    <span class="metric-value">750 <span class="metric-unit">heures/mois</span></span>
-    <span class="metric-label">de sous-titrage générées</span>
-    <span class="metric-detail">25 h/jour · 1 500 minutes/jour · interviews transcrites en moins de 5 minutes</span>
-    <span class="metric-impact">Pour les documentalistes et les journalistes, avec l'extrait vidéo accessible directement.</span>
   </article>
   <article class="metric">
     <p class="metric-kicker">France Télévisions · Perfect Memory</p>
@@ -60,7 +58,7 @@ title: "Senior Data Engineer & Cloud Platform Engineer"
   <article class="metric">
     <p class="metric-kicker">Zydus · Lakehouse AWS</p>
     <span class="metric-value">5 <span class="metric-unit">sources/jour</span></span>
-    <span class="metric-label">ingérées pour ~200 $/mois d'infrastructure</span>
+    <span class="metric-label">ingérées pour 200 $/mois d'infrastructure</span>
     <span class="metric-detail">API, PostgreSQL, SQLite, Excel, SFTP · 100 % Terraform</span>
     <span class="metric-impact">Pour les équipes métier, avec une facture cloud maîtrisée.</span>
   </article>
