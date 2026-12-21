@@ -3,6 +3,8 @@ layout: default
 title: "Senior Data Engineer & Cloud Engineer"
 ---
 
+<h2 id="profil" class="first">Profil</h2>
+
 <div class="hero" id="profil">
   <p class="lead">
     Data & Cloud Platform Engineer senior avec 7 ans d'expérience en ingénierie logicielle et data, dont 4 en data engineering. Je conçois des data plateformes. Au service de mon client je les mets en production avec un souci constant de fiabilité et de maîtrise des coûts. Référent technique sur l'architecture et l'industrialisation, j'accompagne aussi les équipes par le mentorat et la formation. Je recherche un rôle de référent technique sur des plateformes data à forts enjeux.
