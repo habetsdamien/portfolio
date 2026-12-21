@@ -29,12 +29,8 @@ Le site est alors disponible sur `http://localhost:4000/portfolio/`.
 
 Le site est publié avec **GitHub Pages** depuis la branche `master`.
 
-La configuration utilise :
+[https://habetsdamien.github.io/portfolio](https://habetsdamien.github.io/portfolio)
 
-```yaml
-url: "https://habetsdamien.github.io"
-baseurl: "/portfolio"
-```
 
 Si le dépôt est renommé ou si un domaine personnalisé est ajouté, mettre à jour `url` et `baseurl` dans `_config.yml`.
 
