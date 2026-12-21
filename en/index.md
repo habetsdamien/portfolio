@@ -1,9 +1,9 @@
 ---
 layout: default
-title: "Senior Data Engineer & Cloud Engineer"
+title: "Senior Data Engineer"
 permalink: /en/
 lang: en-US
-description: "Senior Data Engineer & Cloud Engineer, 7 years of experience. Data and cloud platforms: design, production and optimization on AWS, Azure and Databricks."
+description: "Senior Data Engineer, 7 years of experience (4 in data engineering). Data platforms on AWS, Azure and Databricks: ingestion, lakehouse, streaming, FinOps."
 translation: /
 translation_lang: fr
 ---
@@ -12,7 +12,7 @@ translation_lang: fr
 
 <div class="hero" id="profil">
   <p class="lead">
-    Senior Data Engineer & Cloud Engineer with 7 years of experience in software, cloud and data engineering, including 4 years at MP Data. I design data and cloud platforms and run them in production for my clients, with a constant focus on reliability and cost control. As a technical lead on architecture and industrialization, I also support teams through mentoring and training. I am looking for a technical lead (Tech Lead) role on high-stakes data platforms.
+    Senior Data Engineer with 7 years of experience in software, platform and data engineering, including 4 years in data engineering at MP Data. I design and run data platforms in production (batch and streaming ingestion, lakehouse, cost control) on AWS, Azure and Databricks. A complementary Platform Engineer skill set (Kubernetes, Terraform, CI/CD) lets me deliver reliable pipelines end to end. As a technical lead on architecture, I also support teams through mentoring and training. I am looking for a Senior Data Engineer role with a technical lead component.
   </p>
   <div class="hero-actions">
     <a class="btn btn-primary" href="{{ '/cv/' | relative_url }}">Full CV (in French)</a>
@@ -25,7 +25,7 @@ translation_lang: fr
 <div class="metrics">
   <article class="metric">
     <p class="metric-kicker">Airbus</p>
-    <span class="metric-value">≈ $1.1M</span>
+    <span class="metric-value">$1.1M</span>
     <span class="metric-label">saved per year</span>
     <span class="metric-detail">Goal: cut Skywise cloud costs without slowing teams down.</span>
     <span class="metric-detail">For: IT leadership and project teams.</span>
@@ -78,9 +78,9 @@ translation_lang: fr
 <div class="company">
   <div class="company-head">
     <h3>MP Data · Data Engineer</h3>
-    <span class="period">January 2023 – present · Paris</span>
+    <span class="period">January 2023 – present · 4 years · Paris</span>
   </div>
-  <p class="company-intro">Successive missions for clients in aerospace, media, pharmaceuticals and energy.</p>
+  <p class="company-intro">Successive data engineering missions for clients in aerospace, media, pharmaceuticals and energy.</p>
 </div>
 
 <article class="mission">
@@ -89,7 +89,7 @@ translation_lang: fr
       <h4>IB2 Bauxite · AVEVA PI System</h4>
       <p class="mission-subtitle">Real-time data engineering · Industrial site in China</p>
     </div>
-    <span class="period">Sept. 2026 – present</span>
+    <span class="period">Sept. 2026 – present · 4 months</span>
   </div>
   <ul>
     <li>Restored the real-time ingestion pipeline for 1,600 sensors (OPC UA through Edge Data Store into PI Data Archive): acquisition rates, noise filtering, compression/deviation and typing of physical quantities.</li>
@@ -135,7 +135,7 @@ translation_lang: fr
       <h4>Zydus · AWS Lakehouse</h4>
       <p class="mission-subtitle">Pharmaceutical company · Architecture and delivery, autonomously</p>
     </div>
-    <span class="period">Sept. 2025 – Feb. 2026</span>
+    <span class="period">Sept. 2025 – Feb. 2026 · 6 months</span>
   </div>
   <ul>
     <li>End-to-end architecture, from ingestion to serving tables, as the client's main technical contact.</li>
@@ -160,7 +160,7 @@ translation_lang: fr
       <h4>Urbasolar · Real-time streaming</h4>
       <p class="mission-subtitle">Solar sensor data · Databricks</p>
     </div>
-    <span class="period">Jan. – June 2025</span>
+    <span class="period">Jan. – June 2025 · 6 months</span>
   </div>
   <ul>
     <li>Real-time ingestion of solar sensor data (Azure IoT Hub, Data Explorer) and medallion transformations on Databricks (PySpark, Auto Loader) for reliable continuous collection.</li>
@@ -181,9 +181,9 @@ translation_lang: fr
   <div class="mission-head">
     <div>
       <h4>France Télévisions · Media Cloud AI</h4>
-      <p class="mission-subtitle">AI platform in production · SRE / DevOps / Data</p>
+      <p class="mission-subtitle">AI platform in production · Data engineering, SRE and DevOps</p>
     </div>
-    <span class="period">Jan. 2023 – Dec. 2024</span>
+    <span class="period">Jan. 2023 – Dec. 2024 · 2 years</span>
   </div>
   <ul>
     <li>Owned production for Media Cloud AI: 1,000 workflows/day and 100 users.</li>
@@ -207,8 +207,8 @@ translation_lang: fr
 
 <div class="company">
   <div class="company-head">
-    <h3>XCG <span>· Data Engineer</span></h3>
-    <span class="period">January 2020 – December 2022 · Paris</span>
+    <h3>XCG <span>· Software Engineer & Platform Engineer</span></h3>
+    <span class="period">January 2020 – December 2022 · 3 years · Paris</span>
   </div>
   <p class="company-intro">Custom Odoo modules for media and services clients, with responsibility for the Kubernetes production environment.</p>
   <ul>
@@ -231,18 +231,18 @@ translation_lang: fr
 <div class="skills">
   <div class="skill-card">
     <h3>1. Data engineering</h3>
-    <p>Python, SQL, PySpark / Spark, Polars, ETL, streaming, data modeling (star schema), medallion architecture, idempotent ingestion.</p>
+    <p>Python, SQL, PySpark / Spark, Polars, batch and streaming data pipelines, ETL / ELT, data lakehouse, data modeling (star schema), medallion architecture, idempotent ingestion.</p>
   </div>
   <div class="skill-card">
     <h3>2. Cloud & infrastructure</h3>
-    <p>AWS (Glue, Lambda, S3, EKS, EC2, CloudWatch), Azure (IoT Hub, Azure Data Explorer, Functions, Managed Grafana), Terraform, Kubernetes, Docker, Ansible, AWX, HashiCorp Vault.</p>
+    <p>AWS (Glue, Lambda, S3, EKS, EC2, CloudWatch), Azure (IoT Hub, Azure Data Explorer, Functions, Managed Grafana), Terraform (Infrastructure as Code), Kubernetes, Docker, Ansible, AWX, HashiCorp Vault.</p>
   </div>
   <div class="skill-card">
     <h3>3. Data platforms</h3>
     <p>Databricks, Palantir Foundry / Skywise, Apache Iceberg, dbt, Power BI, AVEVA PI System.</p>
   </div>
   <div class="skill-card">
-    <h3>4. Development</h3>
+    <h3>4. Software engineering</h3>
     <p>FastAPI, SQLAlchemy, boto3, PyIceberg, PostgreSQL, SQLite, Odoo, PowerShell.</p>
   </div>
   <div class="skill-card">
@@ -250,7 +250,11 @@ translation_lang: fr
     <p>CI/CD (GitLab CI, GitHub Actions, Bitbucket), unit and integration testing, monitoring, alerting, centralized logging (Fluent Bit / Elasticsearch), SLAs, FinOps, cloud cost optimization.</p>
   </div>
   <div class="skill-card">
-    <h3>6. Languages</h3>
+    <h3>6. Personal practice (outside missions)</h3>
+    <p>Apache Airflow, Apache Kafka, Snowflake, Great Expectations: about 1 month of personal practice, not yet used in a client mission.</p>
+  </div>
+  <div class="skill-card">
+    <h3>7. Languages</h3>
     <p>French (native) · English (C1).</p>
   </div>
 </div>
@@ -318,8 +322,8 @@ translation_lang: fr
 <h2 id="contact">Contact</h2>
 
 <div class="contact-card">
-  <h3>Let's talk about your data and cloud challenges.</h3>
-  <p>Open to Senior Data Engineer & Cloud Engineer opportunities, in a technical lead (Tech Lead) role.</p>
+  <h3>Let's talk about your data challenges.</h3>
+  <p>Open to Senior Data Engineer opportunities, with a technical lead (Tech Lead) role.</p>
   <div class="contact-grid">
     <a href="mailto:{{ site.email }}">
       <span>Email</span>

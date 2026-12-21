@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Senior Data Engineer & Cloud Engineer"
+title: "Senior Data Engineer"
 translation: /en/
 translation_lang: en
 ---
@@ -9,7 +9,7 @@ translation_lang: en
 
 <div class="hero" id="profil">
   <p class="lead">
-    Senior Data Engineer & Cloud Engineer avec 7 ans d'expérience en ingénierie logicielle, cloud et data, dont 4 ans chez MP Data. Je conçois des plateformes data et cloud et les mets en production pour mes clients, avec un souci constant de fiabilité et de maîtrise des coûts. Référent technique sur l'architecture et l'industrialisation, j'accompagne aussi les équipes par le mentorat et la formation. Je recherche un rôle de référent technique (Tech Lead) sur des plateformes data à forts enjeux.
+    Senior Data Engineer avec 7 ans d'expérience en ingénierie logicielle, plateforme et data, dont 4 ans en data engineering chez MP Data. Je conçois et mets en production des plateformes de données (ingestion batch et streaming, lakehouse, maîtrise des coûts) sur AWS, Azure et Databricks. Ma casquette complémentaire de Platform Engineer (Kubernetes, Terraform, CI/CD) me permet de livrer des pipelines fiables de bout en bout. Référent technique sur l'architecture, j'accompagne aussi les équipes par le mentorat et la formation. Je recherche un poste de Senior Data Engineer, avec un rôle de référent technique.
   </p>
   <div class="hero-actions">
     <a class="btn btn-primary" href="{{ '/cv/' | relative_url }}">Voir le CV complet</a>
@@ -75,9 +75,9 @@ translation_lang: en
 <div class="company">
   <div class="company-head">
     <h3>MP Data · Data Engineer</h3>
-    <span class="period">Janvier 2023 – aujourd'hui · Paris</span>
+    <span class="period">Janvier 2023 – aujourd'hui · 4 ans · Paris</span>
   </div>
-  <p class="company-intro">Missions successives pour des clients en aéronautique, média, pharmaceutique et énergie.</p>
+  <p class="company-intro">Missions successives de data engineering pour des clients en aéronautique, média, pharmaceutique et énergie.</p>
 </div>
 
 <article class="mission">
@@ -86,7 +86,7 @@ translation_lang: en
       <h4>IB2 Bauxite · AVEVA PI System</h4>
       <p class="mission-subtitle">Data engineering temps réel · Site industriel en Chine</p>
     </div>
-    <span class="period">Sept. 2026 – aujourd'hui</span>
+    <span class="period">Sept. 2026 – aujourd'hui · 4 mois</span>
   </div>
   <ul>
     <li>Remise en service du pipeline d'ingestion temps réel des 1 600 capteurs (OPC UA via Edge Data Store vers PI Data Archive) : fréquences d'acquisition, filtrage anti-bruit, compression/déviation et typage des grandeurs physiques.</li>
@@ -132,7 +132,7 @@ translation_lang: en
       <h4>Zydus · Lakehouse AWS</h4>
       <p class="mission-subtitle">Laboratoire pharmaceutique · Architecture et delivery en autonomie</p>
     </div>
-    <span class="period">Sept. 2025 – Fév. 2026</span>
+    <span class="period">Sept. 2025 – Fév. 2026 · 6 mois</span>
   </div>
   <ul>
     <li>Architecture complète, de l'ingestion aux tables de restitution, en tant qu'interlocuteur privilégié du client.</li>
@@ -157,7 +157,7 @@ translation_lang: en
       <h4>Urbasolar · Streaming temps réel</h4>
       <p class="mission-subtitle">Données de capteurs solaires · Databricks</p>
     </div>
-    <span class="period">Janv. – Juin 2025</span>
+    <span class="period">Janv. – Juin 2025 · 6 mois</span>
   </div>
   <ul>
     <li>Ingestion temps réel des capteurs solaires (Azure IoT Hub, Data Explorer) et transformations médaillon sous Databricks (PySpark, Auto Loader) pour fiabiliser la collecte continue.</li>
@@ -178,9 +178,9 @@ translation_lang: en
   <div class="mission-head">
     <div>
       <h4>France Télévisions · Media Cloud AI</h4>
-      <p class="mission-subtitle">Plateforme IA en production · SRE / DevOps / Data</p>
+      <p class="mission-subtitle">Plateforme IA en production · Data engineering, SRE et DevOps</p>
     </div>
-    <span class="period">Janv. 2023 – Déc. 2024</span>
+    <span class="period">Janv. 2023 – Déc. 2024 · 2 ans</span>
   </div>
   <ul>
     <li>Responsable de la production de Media Cloud AI : 1 000 workflows/jour et 100 utilisateurs.</li>
@@ -204,8 +204,8 @@ translation_lang: en
 
 <div class="company">
   <div class="company-head">
-    <h3>XCG <span>· Data Engineer</span></h3>
-    <span class="period">Janvier 2020 – Décembre 2022 · Paris</span>
+    <h3>XCG <span>· Software Engineer & Platform Engineer</span></h3>
+    <span class="period">Janvier 2020 – Décembre 2022 · 3 ans · Paris</span>
   </div>
   <p class="company-intro">Modules Odoo sur mesure pour des clients média et services, avec responsabilité sur la production Kubernetes.</p>
   <ul>
@@ -228,18 +228,18 @@ translation_lang: en
 <div class="skills">
   <div class="skill-card">
     <h3>1. Data engineering</h3>
-    <p>Python, SQL, PySpark / Spark, Polars, ETL, streaming, modélisation de données (Star Schema), architecture médaillon, ingestion idempotente.</p>
+    <p>Python, SQL, PySpark / Spark, Polars, pipelines de données batch et streaming, ETL / ELT, data lakehouse, modélisation de données (Star Schema), architecture médaillon, ingestion idempotente.</p>
   </div>
   <div class="skill-card">
     <h3>2. Cloud & infrastructure</h3>
-    <p>AWS (Glue, Lambda, S3, EKS, EC2, CloudWatch), Azure (IoT Hub, Azure Data Explorer, Functions, Managed Grafana), Terraform, Kubernetes, Docker, Ansible, AWX, HashiCorp Vault.</p>
+    <p>AWS (Glue, Lambda, S3, EKS, EC2, CloudWatch), Azure (IoT Hub, Azure Data Explorer, Functions, Managed Grafana), Terraform (Infrastructure as Code), Kubernetes, Docker, Ansible, AWX, HashiCorp Vault.</p>
   </div>
   <div class="skill-card">
     <h3>3. Plateformes data</h3>
     <p>Databricks, Palantir Foundry / Skywise, Apache Iceberg, dbt, Power BI, AVEVA PI System.</p>
   </div>
   <div class="skill-card">
-    <h3>4. Développement</h3>
+    <h3>4. Ingénierie logicielle</h3>
     <p>FastAPI, SQLAlchemy, boto3, PyIceberg, PostgreSQL, SQLite, Odoo, PowerShell.</p>
   </div>
   <div class="skill-card">
@@ -247,7 +247,11 @@ translation_lang: en
     <p>CI/CD (GitLab CI, GitHub Actions, Bitbucket), tests unitaires et d'intégration, supervision, alerting, centralisation des logs (Fluent Bit / Elasticsearch), SLA, FinOps, optimisation des coûts cloud.</p>
   </div>
   <div class="skill-card">
-    <h3>6. Langues</h3>
+    <h3>6. Pratique personnelle (hors mission)</h3>
+    <p>Apache Airflow, Apache Kafka, Snowflake, Great Expectations : environ 1 mois de pratique personnelle, pas encore utilisés en mission.</p>
+  </div>
+  <div class="skill-card">
+    <h3>7. Langues</h3>
     <p>Français natif · Anglais C1.</p>
   </div>
 </div>
@@ -315,8 +319,8 @@ translation_lang: en
 <h2 id="contact">Contact</h2>
 
 <div class="contact-card">
-  <h3>Parlons de vos enjeux data et cloud.</h3>
-  <p>Ouvert aux opportunités de Senior Data Engineer & Cloud Engineer, en rôle de référent technique (Tech Lead).</p>
+  <h3>Parlons de vos enjeux data.</h3>
+  <p>Ouvert aux opportunités de Senior Data Engineer, avec un rôle de référent technique (Tech Lead).</p>
   <div class="contact-grid">
     <a href="mailto:{{ site.email }}">
       <span>Email</span>

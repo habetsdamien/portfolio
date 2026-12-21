@@ -13,7 +13,7 @@ permalink: /cv/
 
 <h2 class="first">Profil</h2>
 
-Senior Data Engineer & Cloud Engineer avec **7 ans d'expérience** en ingénierie logicielle, cloud et data, dont **4 ans chez MP Data**. Spécialisé dans la conception, la mise en production et l'optimisation (fiabilité, coûts) de plateformes data et cloud, de l'architecture au run, je recherche un poste opérationnel et de référent technique (Tech Lead) axé sur l'industrialisation et la création de valeur.
+Senior Data Engineer avec **7 ans d'expérience** en ingénierie logicielle, plateforme et data, dont **4 ans en data engineering chez MP Data**. Spécialisé dans la conception, la mise en production et l'optimisation (fiabilité, coûts) de plateformes de données, de l'architecture au run, avec une casquette complémentaire de Platform Engineer (Kubernetes, Terraform, CI/CD). Je recherche un poste de Senior Data Engineer, avec un rôle de référent technique (Tech Lead) axé sur l'industrialisation et la création de valeur.
 
 **Recruteur et formateur interne auprès de 100 consultants**, j'interviens sur l'ensemble du cycle : cadrage, architecture, développement, industrialisation, supervision et transmission.
 
@@ -73,23 +73,27 @@ Senior Data Engineer & Cloud Engineer avec **7 ans d'expérience** en ingénieri
 <div class="skills">
   <div class="skill-card">
     <h3>Data engineering</h3>
-    <p>Python, SQL, PySpark / Spark, Polars, ETL, streaming, modélisation de données (Star Schema), architecture médaillon, ingestion idempotente.</p>
+    <p>Python, SQL, PySpark / Spark, Polars, pipelines de données batch et streaming, ETL / ELT, data lakehouse, modélisation de données (Star Schema), architecture médaillon, ingestion idempotente.</p>
   </div>
   <div class="skill-card">
     <h3>Cloud & infrastructure</h3>
-    <p>AWS (Glue, Lambda, S3, EKS, EC2, CloudWatch), Azure (IoT Hub, Azure Data Explorer, Functions, Managed Grafana), Terraform, Kubernetes, Docker, Ansible, AWX, HashiCorp Vault.</p>
+    <p>AWS (Glue, Lambda, S3, EKS, EC2, CloudWatch), Azure (IoT Hub, Azure Data Explorer, Functions, Managed Grafana), Terraform (Infrastructure as Code), Kubernetes, Docker, Ansible, AWX, HashiCorp Vault.</p>
   </div>
   <div class="skill-card">
     <h3>Plateformes data</h3>
     <p>Databricks, Palantir Foundry / Skywise, Apache Iceberg, dbt, Power BI, AVEVA PI System.</p>
   </div>
   <div class="skill-card">
-    <h3>Développement</h3>
+    <h3>Ingénierie logicielle</h3>
     <p>FastAPI, SQLAlchemy, boto3, PyIceberg, PostgreSQL, SQLite, Odoo, PowerShell.</p>
   </div>
   <div class="skill-card">
     <h3>Production & qualité</h3>
     <p>CI/CD (GitLab CI, GitHub Actions, Bitbucket), tests unitaires et d'intégration, supervision, alerting, centralisation des logs (Fluent Bit / Elasticsearch), SLA, FinOps, optimisation des coûts cloud.</p>
+  </div>
+  <div class="skill-card">
+    <h3>Pratique personnelle (hors mission)</h3>
+    <p>Apache Airflow, Apache Kafka, Snowflake, Great Expectations : environ 1 mois de pratique personnelle, pas encore utilisés en mission.</p>
   </div>
   <div class="skill-card">
     <h3>Langues</h3>
@@ -102,9 +106,9 @@ Senior Data Engineer & Cloud Engineer avec **7 ans d'expérience** en ingénieri
 <div class="company">
   <div class="company-head">
     <h3>MP Data <span>· Data Engineer</span></h3>
-    <span class="period">Janvier 2023 – aujourd'hui · Paris</span>
+    <span class="period">Janvier 2023 – aujourd'hui · 4 ans · Paris</span>
   </div>
-  <p class="company-intro">Missions successives pour des clients en aéronautique, média, pharmaceutique et énergie.</p>
+  <p class="company-intro">Missions successives de data engineering pour des clients en aéronautique, média, pharmaceutique et énergie.</p>
 </div>
 
 <article class="mission">
@@ -113,7 +117,7 @@ Senior Data Engineer & Cloud Engineer avec **7 ans d'expérience** en ingénieri
       <h4>IB2 Bauxite · AVEVA PI System</h4>
       <p class="mission-subtitle">Mission data engineering temps réel · Site industriel en Chine</p>
     </div>
-    <span class="period">Septembre 2026 – aujourd'hui</span>
+    <span class="period">Septembre 2026 – aujourd'hui · 4 mois</span>
   </div>
   <ul>
     <li>Remettre en service le pipeline d'ingestion temps réel des 1 600 capteurs (OPC UA via Edge Data Store vers PI Data Archive) : configuration des fréquences d'acquisition, filtrage anti-bruit, compression/déviation et typage des grandeurs physiques (continues vs discrètes).</li>
@@ -133,9 +137,9 @@ Senior Data Engineer & Cloud Engineer avec **7 ans d'expérience** en ingénieri
   <div class="mission-head">
     <div>
       <h4>Airbus · FinOps Cloud sur Skywise</h4>
-      <p class="mission-subtitle">Palantir Foundry · 6 mois</p>
+      <p class="mission-subtitle">Palantir Foundry · Pilotage de la stratégie FinOps</p>
     </div>
-    <span class="period">Mars – Septembre 2026</span>
+    <span class="period">Mars – Septembre 2026 · 6 mois</span>
   </div>
   <ul>
     <li>Analyser les coûts cloud et piloter les optimisations avec PySpark et SQL : 92 k$/mois d'économies générées sur la mission, soit 1,1 M$ annualisés.</li>
@@ -159,7 +163,7 @@ Senior Data Engineer & Cloud Engineer avec **7 ans d'expérience** en ingénieri
       <h4>Zydus · Lakehouse AWS</h4>
       <p class="mission-subtitle">Laboratoire pharmaceutique · Architecture et delivery en autonomie</p>
     </div>
-    <span class="period">Septembre 2025 – Février 2026</span>
+    <span class="period">Septembre 2025 – Février 2026 · 6 mois</span>
   </div>
   <ul>
     <li>Définir l'architecture, de l'ingestion aux tables de restitution, et être l'interlocuteur privilégié du client.</li>
@@ -184,7 +188,7 @@ Senior Data Engineer & Cloud Engineer avec **7 ans d'expérience** en ingénieri
       <h4>Urbasolar · Streaming temps réel</h4>
       <p class="mission-subtitle">Données de capteurs solaires · Databricks</p>
     </div>
-    <span class="period">Janvier – Juin 2025</span>
+    <span class="period">Janvier – Juin 2025 · 6 mois</span>
   </div>
   <ul>
     <li>Concevoir l'ingestion temps réel des capteurs solaires (Azure IoT Hub, Data Explorer) et les transformations médaillon sous Databricks (PySpark, Auto Loader) pour fiabiliser la collecte continue.</li>
@@ -205,9 +209,9 @@ Senior Data Engineer & Cloud Engineer avec **7 ans d'expérience** en ingénieri
   <div class="mission-head">
     <div>
       <h4>France Télévisions · Media Cloud AI</h4>
-      <p class="mission-subtitle">Plateforme IA en production · SRE / DevOps / Data</p>
+      <p class="mission-subtitle">Plateforme IA en production · Data engineering, SRE et DevOps</p>
     </div>
-    <span class="period">Janvier 2023 – Décembre 2024</span>
+    <span class="period">Janvier 2023 – Décembre 2024 · 2 ans</span>
   </div>
   <ul>
     <li>Piloter la production de Media Cloud AI (produit phare de France Télévisions) : 1 000 workflows/jour, 100 utilisateurs, et maîtrise des coûts cloud sur AWS (Terraform, EKS, GPU T4) via l'auto-scaling EC2, les lifecycle policies S3, la centralisation des logs (Fluent Bit / Elasticsearch), le monitoring CloudWatch et la sécurisation des secrets (Vault).</li>
@@ -229,8 +233,8 @@ Senior Data Engineer & Cloud Engineer avec **7 ans d'expérience** en ingénieri
 
 <div class="company">
   <div class="company-head">
-    <h3>XCG <span>· Data Engineer</span></h3>
-    <span class="period">Janvier 2020 – Décembre 2022 · Paris</span>
+    <h3>XCG <span>· Software Engineer & Platform Engineer</span></h3>
+    <span class="period">Janvier 2020 – Décembre 2022 · 3 ans · Paris</span>
   </div>
   <p class="company-intro">Modules Odoo sur mesure pour des clients média et services, avec responsabilité sur la production Kubernetes.</p>
   <ul>
@@ -316,8 +320,8 @@ Senior Data Engineer & Cloud Engineer avec **7 ans d'expérience** en ingénieri
 <h2>Contact</h2>
 
 <div class="contact-card">
-  <h3>Parlons de vos enjeux data et cloud.</h3>
-  <p>Ouvert aux opportunités de Senior Data Engineer & Cloud Engineer, en rôle de référent technique (Tech Lead).</p>
+  <h3>Parlons de vos enjeux data.</h3>
+  <p>Ouvert aux opportunités de Senior Data Engineer, avec un rôle de référent technique (Tech Lead).</p>
   <div class="contact-grid">
     <a href="mailto:{{ site.email }}">
       <span>Email</span>
