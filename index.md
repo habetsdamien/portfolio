@@ -13,7 +13,7 @@ title: "Senior Data Engineer & Cloud Engineer"
   </div>
 </div>
 
-<h2 id="resultats" class="first">Réalisations &amp; résultats nets</h2>
+<h2 id="resultats" class="first">Mes Projets en Chiffres</h2>
 
 <div class="metrics">
   <article class="metric">
