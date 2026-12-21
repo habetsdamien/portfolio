@@ -19,28 +19,28 @@ title: "Senior Data Engineer & Cloud Platform Engineer"
 
 <div class="metrics">
   <article class="metric">
-    <p class="metric-kicker">Airbus · FinOps</p>
+    <p class="metric-kicker">Airbus</p>
     <span class="metric-value">1,1 M$</span>
     <span class="metric-label">économisés par an</span>
-    <span class="metric-detail">Objectif : faire des économies sans ralentir les équipes.</span>
+    <span class="metric-detail">Objectif : Faire des économies sans ralentir les équipes.</span>
     <span class="metric-impact">Pour la direction et les équipes projet, qui repartent avec les bons réflexes FinOps.</span>
   </article>
   <article class="metric">
-    <p class="metric-kicker">IB2 Bauxite · AVEVA PI System</p>
+    <p class="metric-kicker">IB2 Bauxite</p>
     <span class="metric-value">1 600 capteurs</span>
     <span class="metric-label">supervisés en temps réel</span>
     <span class="metric-detail">Objectif : Suivre la performance de l'usine en direct.</span>
     <span class="metric-impact">Pour les ingénieurs procédés, le responsable de production et le comité de direction.</span>
   </article>
   <article class="metric">
-    <p class="metric-kicker">France Télévisions · Jeux Olympiques 2024</p>
+    <p class="metric-kicker">Jeux Olympiques 2024</p>
     <span class="metric-value">750 heures/mois</span>
     <span class="metric-label">de sous-titrage générées</span>
     <span class="metric-detail">Objectif : Faciliter la recherche dans les interviews sportives.</span>
     <span class="metric-impact">Pour les documentalistes et les journalistes, avec l'extrait vidéo accessible directement.</span>
   </article>
   <article class="metric">
-    <p class="metric-kicker">France Télévisions · Media Cloud AI</p>
+    <p class="metric-kicker">Media Cloud AI</p>
     <span class="metric-value">1 000 workflows IA/jour</span>
     <span class="metric-label">traités en production</span>
     <span class="metric-detail">Objectif : Enrichir les programmes avec de l'IA. (vignettes, segmentation, ...)</span>
@@ -64,15 +64,9 @@ title: "Senior Data Engineer & Cloud Platform Engineer"
 
 <h2 id="profil">Profil</h2>
 
-Data & Cloud Platform Engineer senior avec **7 ans d'expérience** en ingénierie logicielle et data, dont **4 ans chez MP Data**. Spécialisé dans la conception, la mise en production et l'optimisation de plateformes data et cloud, de l'architecture au run.
+Data & Cloud Platform Engineer senior avec 7 ans d'expérience en ingénierie logicielle et data, dont 4 ans chez MP Data. Spécialisé dans la conception, la mise en production et l'optimisation de plateformes data et cloud, de l'architecture au run.
 
-J'interviens comme **référent technique** : choix d'architecture, industrialisation, mentorat et formation. Mon objectif : livrer des plateformes fiables, sobres et utiles au métier.
-
-**Ce que j'apporte :**
-
-- Des plateformes data et cloud pensées pour la production.
-- Une culture FinOps et SRE : coûts maîtrisés, SLA, expertise en observabilité.
-- Un rôle de référent technique : mentorat, formation, avant-vente et recrutement.
+J'interviens comme référent technique : choix d'architecture, industrialisation, mentorat et formation. Mon objectif : livrer des plateformes fiables, sobres et utiles au métier.
 
 <h2 id="experience">Expérience</h2>
 
@@ -259,7 +253,7 @@ J'interviens comme **référent technique** : choix d'architecture, industrialis
 <div class="leadership-grid">
   <div class="leadership-item">
     <h3>Mentorat & formation</h3>
-    <p>Encadrement de 3 Data Engineers juniors, formation de 2 collaborateurs et création d'une formation interne « Software Engineer » pour 100 consultants, du junior au senior.</p>
+    <p>Encadrement de 3 Data Engineers juniors, formation de 2 collaborateurs et création d'une formation interne « Software Engineer » pour 100 consultants.</p>
   </div>
   <div class="leadership-item">
     <h3>Avant-vente</h3>
