@@ -294,10 +294,10 @@ strong {
 .content .metric-kicker {
   margin: 0 0 6px;
   color: var(--accent-dark);
-  font-size: 0.68rem;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
 }
 
 .metric-value {
@@ -307,12 +307,6 @@ strong {
   font-weight: 800;
   line-height: 1.15;
   letter-spacing: -0.03em;
-}
-
-.metric-unit {
-  font-size: 0.9rem;
-  font-weight: 700;
-  letter-spacing: 0;
 }
 
 .metric-label {
@@ -450,30 +444,6 @@ strong {
   margin: 2px 0 0;
   color: var(--muted);
   font-size: 0.8rem;
-}
-
-.mission-result {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 8px;
-  margin: 0 0 0.9rem;
-  padding: 8px 12px;
-  background: #f0fdfa;
-  border-left: 3px solid var(--accent);
-  border-radius: 0 8px 8px 0;
-  color: var(--text);
-  font-size: 0.88rem;
-  font-weight: 600;
-  line-height: 1.5;
-}
-
-.mission-result span {
-  color: var(--accent-dark);
-  font-size: 0.68rem;
-  font-weight: 800;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
 }
 
 .mission ul {

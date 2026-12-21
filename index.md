@@ -94,7 +94,6 @@ J'interviens comme **référent technique** : choix d'architecture, industrialis
     </div>
     <span class="period">Sept. 2026 – aujourd'hui</span>
   </div>
-  <p class="mission-result"><span>Résultat</span> 1 600 capteurs temps réel supervisés, de l'usine chinoise jusqu'aux équipes en Europe.</p>
   <ul>
     <li>Remise en service du pipeline d'ingestion temps réel (OPC UA via Edge Data Store vers PI Data Archive) : fréquences d'acquisition, filtrage anti-bruit, compression/déviation et typage des grandeurs physiques.</li>
     <li>Modélisation de l'usine de raffinage dans Asset Framework, conception des vues PI Vision et du reporting quotidien de KPI exporté via webhook Teams.</li>
@@ -117,9 +116,8 @@ J'interviens comme **référent technique** : choix d'architecture, industrialis
     </div>
     <span class="period">Mars – Sept. 2026 · 6 mois</span>
   </div>
-  <p class="mission-result"><span>Résultat</span> 1,1 M$ économisés sur l'année, avec 10 responsables de projets embarqués.</p>
   <ul>
-    <li>Analyse des coûts cloud et pilotage des optimisations avec PySpark et SQL : <strong>90 k$/mois d'économies</strong>, soit plus de 1,1 M$ annualisés.</li>
+    <li>Analyse des coûts cloud et pilotage des optimisations avec PySpark et SQL : 90 k$/mois d'économies, soit plus de 1,1 M$ annualisés.</li>
     <li>Accompagnement de 10 responsables de projets dans la mise en œuvre des optimisations et la réalisation des gains.</li>
     <li>Encadrement de 3 Data Engineers juniors : revues de code, bonnes pratiques et montée en compétence.</li>
     <li>Dashboards financiers pour la direction et techniques pour les développeurs avec SQL et Contour.</li>
@@ -142,12 +140,11 @@ J'interviens comme **référent technique** : choix d'architecture, industrialis
     </div>
     <span class="period">Sept. 2025 – Fév. 2026</span>
   </div>
-  <p class="mission-result"><span>Résultat</span> 5 sources ingérées chaque jour pour environ 200 $/mois d'infrastructure.</p>
   <ul>
     <li>Architecture complète, de l'ingestion aux tables de restitution, en tant qu'interlocuteur privilégié du client.</li>
     <li>Ingestion quotidienne de 5 sources hétérogènes (API, PostgreSQL, SQLite, Excel, SFTP) avec AWS Glue, Lambda et des connecteurs Python PyIceberg idempotents.</li>
     <li>Tables Iceberg en architecture médaillon et transformations silver/gold avec dbt.</li>
-    <li>Déploiement 100 % Terraform, CI/CD Bitbucket, supervision CloudWatch et passerelle Power BI, pour environ <strong>200 $/mois</strong> d'infrastructure.</li>
+    <li>Déploiement 100 % Terraform, CI/CD Bitbucket, supervision CloudWatch et passerelle Power BI, pour environ 200 $/mois d'infrastructure.</li>
   </ul>
   <p class="tags">
     <span class="tag">AWS</span>
@@ -168,9 +165,8 @@ J'interviens comme **référent technique** : choix d'architecture, industrialis
     </div>
     <span class="period">Janv. 2023 – Déc. 2024</span>
   </div>
-  <p class="mission-result"><span>Résultat</span> 1 000 workflows IA par jour pour 100 utilisateurs, dont le sous-titrage des JO 2024 en moins de 5 minutes.</p>
   <ul>
-    <li>Responsable de la production de Media Cloud AI : <strong>1 000 workflows/jour</strong> et <strong>100 utilisateurs</strong>.</li>
+    <li>Responsable de la production de Media Cloud AI : 1 000 workflows/jour et 100 utilisateurs.</li>
     <li>Maîtrise des coûts cloud AWS (Terraform, EKS, GPU T4) via auto-scaling EC2, lifecycle policies S3, centralisation des logs (Fluent Bit / Elasticsearch), monitoring CloudWatch et sécurisation des secrets (Vault).</li>
     <li>Migration du cluster Kubernetes on-premise vers AWS EKS en 3 mois, sans interruption de service : 10 nœuds, 30 microservices et de nombreuses bases de données.</li>
     <li>Transcription et traduction des interviews sportives des JO 2024, soit 25 h de sous-titrage générées par jour, avec un résultat en 5 minutes maximum pour des interviews de 20 à 40 minutes.</li>
@@ -195,7 +191,6 @@ J'interviens comme **référent technique** : choix d'architecture, industrialis
     </div>
     <span class="period">Janv. – Juin 2025</span>
   </div>
-  <p class="mission-result"><span>Résultat</span> Une collecte temps réel fiabilisée, de l'ingestion IoT jusqu'à l'API de production.</p>
   <ul>
     <li>Ingestion temps réel des capteurs solaires (Azure IoT Hub, Data Explorer) et transformations médaillon sous Databricks (PySpark, Auto Loader) pour fiabiliser la collecte continue.</li>
     <li>Azure Functions Python et API FastAPI sur PostgreSQL pour exposer les données de production en temps réel.</li>

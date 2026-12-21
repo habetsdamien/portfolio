@@ -109,7 +109,6 @@ Data & Cloud Platform Engineer senior avec **7 ans d'expérience** en ingénieri
     </div>
     <span class="period">Septembre 2026 – aujourd'hui</span>
   </div>
-  <p class="mission-result"><span>Résultat</span> 1 600 capteurs temps réel supervisés, de l'usine chinoise jusqu'aux équipes en Europe.</p>
   <ul>
     <li>Remettre en service le pipeline d'ingestion temps réel (OPC UA via Edge Data Store vers PI Data Archive) : configuration des fréquences d'acquisition, filtrage anti-bruit, compression/déviation et typage des grandeurs physiques (continues vs discrètes).</li>
     <li>Modéliser l'usine de raffinage dans Asset Framework (templatisation des Assets et calculs d'analyses) et concevoir les vues PI Vision ainsi que le reporting quotidien de KPI exporté via webhook Teams.</li>
@@ -132,9 +131,8 @@ Data & Cloud Platform Engineer senior avec **7 ans d'expérience** en ingénieri
     </div>
     <span class="period">Mars – Septembre 2026</span>
   </div>
-  <p class="mission-result"><span>Résultat</span> 1,1 M$ économisés sur l'année, avec 10 responsables de projets embarqués.</p>
   <ul>
-    <li>Analyser les coûts cloud et piloter les optimisations avec PySpark et SQL : <strong>90 k$/mois d'économies</strong> générées sur la mission, soit plus de 1,1 M$ annualisés.</li>
+    <li>Analyser les coûts cloud et piloter les optimisations avec PySpark et SQL : 90 k$/mois d'économies générées sur la mission, soit plus de 1,1 M$ annualisés.</li>
     <li>Accompagner 10 responsables de projets dans la mise en œuvre des optimisations et la réalisation des gains.</li>
     <li>Encadrer 3 Data Engineers juniors (équipe de 10) : revues de code, bonnes pratiques et montée en compétence.</li>
     <li>Déployer des dashboards financiers pour la direction et techniques pour les développeurs avec SQL et Contour.</li>
@@ -157,12 +155,11 @@ Data & Cloud Platform Engineer senior avec **7 ans d'expérience** en ingénieri
     </div>
     <span class="period">Septembre 2025 – Février 2026</span>
   </div>
-  <p class="mission-result"><span>Résultat</span> 5 sources ingérées chaque jour pour environ 200 $/mois d'infrastructure.</p>
   <ul>
     <li>Définir l'architecture, de l'ingestion aux tables de restitution, et être l'interlocuteur privilégié du client.</li>
     <li>Concevoir l'ingestion quotidienne de 5 sources hétérogènes (API, PostgreSQL, SQLite, Excel, SFTP) avec AWS Glue, Lambda et des connecteurs Python PyIceberg idempotents.</li>
     <li>Structurer les tables Iceberg en architecture médaillon et développer les transformations silver et gold avec dbt.</li>
-    <li>Industrialiser le déploiement (100 % Terraform, CI/CD Bitbucket) et la supervision (alertes CloudWatch, passerelle Power BI) tout en maintenant le coût d'infrastructure autour de <strong>200 $/mois</strong>.</li>
+    <li>Industrialiser le déploiement (100 % Terraform, CI/CD Bitbucket) et la supervision (alertes CloudWatch, passerelle Power BI) tout en maintenant le coût d'infrastructure autour de 200 $/mois.</li>
   </ul>
   <p class="tags">
     <span class="tag">AWS</span>
@@ -183,7 +180,6 @@ Data & Cloud Platform Engineer senior avec **7 ans d'expérience** en ingénieri
     </div>
     <span class="period">Janvier – Juin 2025</span>
   </div>
-  <p class="mission-result"><span>Résultat</span> Une collecte temps réel fiabilisée, de l'ingestion IoT jusqu'à l'API de production.</p>
   <ul>
     <li>Concevoir l'ingestion temps réel des capteurs solaires (Azure IoT Hub, Data Explorer) et les transformations médaillon sous Databricks (PySpark, Auto Loader) pour fiabiliser la collecte continue.</li>
     <li>Développer des Azure Functions Python et une API FastAPI sur PostgreSQL pour exposer les données de production en temps réel.</li>
@@ -207,7 +203,6 @@ Data & Cloud Platform Engineer senior avec **7 ans d'expérience** en ingénieri
     </div>
     <span class="period">Janvier 2023 – Décembre 2024</span>
   </div>
-  <p class="mission-result"><span>Résultat</span> 1 000 workflows IA par jour pour 100 utilisateurs, dont le sous-titrage des JO 2024 en moins de 5 minutes.</p>
   <ul>
     <li>Piloter la production de Media Cloud AI (produit phare de France Télévisions) : 1 000 workflows/jour, 100 utilisateurs, et maîtrise des coûts cloud sur AWS (Terraform, EKS, GPU T4) via l'auto-scaling EC2, les lifecycle policies S3, la centralisation des logs (Fluent Bit / Elasticsearch), le monitoring CloudWatch et la sécurisation des secrets (Vault).</li>
     <li>Migrer le cluster Kubernetes on-premise vers AWS EKS en 3 mois, sans interruption de service : 10 nœuds, 30 microservices et de nombreuses bases de données.</li>
