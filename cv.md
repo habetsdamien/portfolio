@@ -18,30 +18,48 @@ Data & Cloud Platform Engineer senior avec **7 ans d'expérience** en ingénieri
 **Recruteur et formateur interne auprès de 100 consultants**, j'interviens sur l'ensemble du cycle : cadrage, architecture, développement, industrialisation, supervision et transmission.
 
 <div class="metrics">
-  <div class="metric">
-    <span class="metric-value">1,1 M$</span>
-    <span class="metric-label">économisés par an chez Airbus</span>
+  <article class="metric">
+    <p class="metric-kicker">Airbus · FinOps</p>
+    <span class="metric-value">1,1 <span class="metric-unit">M$</span></span>
+    <span class="metric-label">économisés par an</span>
     <span class="metric-detail">90 k$/mois sur Skywise · 10 responsables de projets impliqués</span>
     <span class="metric-impact">Pour la direction et les équipes projet, qui repartent avec les bons réflexes FinOps.</span>
-  </div>
-  <div class="metric">
-    <span class="metric-value">1 000</span>
-    <span class="metric-label">workflows IA traités chaque jour</span>
-    <span class="metric-detail">Media Cloud AI · France Télévisions · 100 utilisateurs</span>
-    <span class="metric-impact">Pour les journalistes et documentalistes, dont le sous-titrage des JO 2024.</span>
-  </div>
-  <div class="metric">
-    <span class="metric-value">1 600</span>
-    <span class="metric-label">capteurs industriels supervisés en temps réel</span>
-    <span class="metric-detail">IB2 Bauxite · AVEVA PI System · Chine–Europe</span>
+  </article>
+  <article class="metric">
+    <p class="metric-kicker">IB2 Bauxite · AVEVA PI System</p>
+    <span class="metric-value">1 600 <span class="metric-unit">capteurs</span></span>
+    <span class="metric-label">supervisés en temps réel</span>
+    <span class="metric-detail">Usine de bauxite en Chine · flux Chine–Europe</span>
     <span class="metric-impact">Pour les ingénieurs procédés, le responsable de production et le comité de direction.</span>
-  </div>
-  <div class="metric">
-    <span class="metric-value">5</span>
-    <span class="metric-label">sources ingérées chaque jour pour ~200 $/mois</span>
-    <span class="metric-detail">Lakehouse AWS Zydus · 100 % Terraform</span>
+  </article>
+  <article class="metric">
+    <p class="metric-kicker">France Télévisions · Media Cloud AI</p>
+    <span class="metric-value">1 000 <span class="metric-unit">workflows IA/jour</span></span>
+    <span class="metric-label">traités en production</span>
+    <span class="metric-detail">100 utilisateurs · plateforme IA de France Télévisions</span>
+    <span class="metric-impact">Pour les journalistes et documentalistes, dont le sous-titrage des JO 2024.</span>
+  </article>
+  <article class="metric">
+    <p class="metric-kicker">France Télévisions · JO 2024</p>
+    <span class="metric-value">750 <span class="metric-unit">heures/mois</span></span>
+    <span class="metric-label">de sous-titrage générées</span>
+    <span class="metric-detail">25 h/jour · 1 500 minutes/jour · interviews transcrites en moins de 5 minutes</span>
+    <span class="metric-impact">Pour les documentalistes et les journalistes, avec l'extrait vidéo accessible directement.</span>
+  </article>
+  <article class="metric">
+    <p class="metric-kicker">France Télévisions · Perfect Memory</p>
+    <span class="metric-value">1 <span class="metric-unit">pétaoctet</span></span>
+    <span class="metric-label">de contenus TV traités</span>
+    <span class="metric-detail">AWS Lambda et S3 · ingestion idempotente</span>
+    <span class="metric-impact">Pour les équipes éditoriales, avec une ingestion fiable à très grande échelle.</span>
+  </article>
+  <article class="metric">
+    <p class="metric-kicker">Zydus · Lakehouse AWS</p>
+    <span class="metric-value">5 <span class="metric-unit">sources/jour</span></span>
+    <span class="metric-label">ingérées pour ~200 $/mois d'infrastructure</span>
+    <span class="metric-detail">API, PostgreSQL, SQLite, Excel, SFTP · 100 % Terraform</span>
     <span class="metric-impact">Pour les équipes métier, avec une facture cloud maîtrisée.</span>
-  </div>
+  </article>
 </div>
 
 <h2>Compétences clés</h2>
@@ -193,8 +211,8 @@ Data & Cloud Platform Engineer senior avec **7 ans d'expérience** en ingénieri
   <ul>
     <li>Piloter la production de Media Cloud AI (produit phare de France Télévisions) : 1 000 workflows/jour, 100 utilisateurs, et maîtrise des coûts cloud sur AWS (Terraform, EKS, GPU T4) via l'auto-scaling EC2, les lifecycle policies S3, la centralisation des logs (Fluent Bit / Elasticsearch), le monitoring CloudWatch et la sécurisation des secrets (Vault).</li>
     <li>Migrer le cluster Kubernetes on-premise vers AWS EKS en 3 mois, sans interruption de service : 10 nœuds, 30 microservices et de nombreuses bases de données.</li>
-    <li>Piloter en rôle de Product Owner la transcription et la traduction des interviews sportives des JO 2024 : interviews de 20 à 40 minutes, résultat en 5 minutes maximum grâce au GPU, pour 10 utilisateurs.</li>
-    <li>Traiter 500 To de contenus TV pour le projet Perfect Memory avec AWS Lambda et S3, en ingestion idempotente.</li>
+    <li>Piloter en rôle de Product Owner la transcription et la traduction des interviews sportives des JO 2024, soit 25 h de sous-titrage générées par jour : interviews de 20 à 40 minutes, résultat en 5 minutes maximum grâce au GPU, pour 10 utilisateurs.</li>
+    <li>Traiter 1 pétaoctet de contenus TV pour le projet Perfect Memory avec AWS Lambda et S3, en ingestion idempotente.</li>
     <li>Automatiser le déploiement des nœuds Kubernetes avec AWX et Ansible.</li>
   </ul>
   <p class="tags">

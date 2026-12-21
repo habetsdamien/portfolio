@@ -17,57 +17,52 @@ title: "Senior Data Engineer & Cloud Platform Engineer"
   </div>
 </div>
 
-<h2 id="resultats" class="first">Résultats nets</h2>
+<h2 id="resultats" class="first">Réalisations &amp; résultats nets</h2>
 
-<p class="section-intro">Des chiffres mesurés en production, et ce qu'ils changent concrètement pour les équipes.</p>
+<p class="section-intro">Des résultats mesurés en production, et ce qu'ils changent concrètement pour les équipes.</p>
 
 <div class="metrics">
-  <div class="metric">
-    <span class="metric-value">1,1 M$</span>
-    <span class="metric-label">économisés par an chez Airbus</span>
+  <article class="metric">
+    <p class="metric-kicker">Airbus · FinOps</p>
+    <span class="metric-value">1,1 <span class="metric-unit">M$</span></span>
+    <span class="metric-label">économisés par an</span>
     <span class="metric-detail">90 k$/mois sur Skywise · 10 responsables de projets impliqués</span>
     <span class="metric-impact">Pour la direction et les équipes projet, qui repartent avec les bons réflexes FinOps.</span>
-  </div>
-  <div class="metric">
-    <span class="metric-value">1 000</span>
-    <span class="metric-label">workflows IA traités chaque jour</span>
-    <span class="metric-detail">Media Cloud AI · France Télévisions · 100 utilisateurs</span>
-    <span class="metric-impact">Pour les journalistes et documentalistes, dont le sous-titrage des JO 2024.</span>
-  </div>
-  <div class="metric">
-    <span class="metric-value">1 600</span>
-    <span class="metric-label">capteurs industriels supervisés en temps réel</span>
-    <span class="metric-detail">IB2 Bauxite · AVEVA PI System · Chine–Europe</span>
+  </article>
+  <article class="metric">
+    <p class="metric-kicker">IB2 Bauxite · AVEVA PI System</p>
+    <span class="metric-value">1 600 <span class="metric-unit">capteurs</span></span>
+    <span class="metric-label">supervisés en temps réel</span>
+    <span class="metric-detail">Usine de bauxite en Chine · flux Chine–Europe</span>
     <span class="metric-impact">Pour les ingénieurs procédés, le responsable de production et le comité de direction.</span>
-  </div>
-  <div class="metric">
-    <span class="metric-value">5</span>
-    <span class="metric-label">sources ingérées chaque jour pour ~200 $/mois</span>
-    <span class="metric-detail">Lakehouse AWS Zydus · 100 % Terraform</span>
+  </article>
+  <article class="metric">
+    <p class="metric-kicker">France Télévisions · Media Cloud AI</p>
+    <span class="metric-value">1 000 <span class="metric-unit">workflows IA/jour</span></span>
+    <span class="metric-label">traités en production</span>
+    <span class="metric-detail">100 utilisateurs · plateforme IA de France Télévisions</span>
+    <span class="metric-impact">Pour les journalistes et documentalistes, dont le sous-titrage des JO 2024.</span>
+  </article>
+  <article class="metric">
+    <p class="metric-kicker">France Télévisions · JO 2024</p>
+    <span class="metric-value">750 <span class="metric-unit">heures/mois</span></span>
+    <span class="metric-label">de sous-titrage générées</span>
+    <span class="metric-detail">25 h/jour · 1 500 minutes/jour · interviews transcrites en moins de 5 minutes</span>
+    <span class="metric-impact">Pour les documentalistes et les journalistes, avec l'extrait vidéo accessible directement.</span>
+  </article>
+  <article class="metric">
+    <p class="metric-kicker">France Télévisions · Perfect Memory</p>
+    <span class="metric-value">1 <span class="metric-unit">pétaoctet</span></span>
+    <span class="metric-label">de contenus TV traités</span>
+    <span class="metric-detail">AWS Lambda et S3 · ingestion idempotente</span>
+    <span class="metric-impact">Pour les équipes éditoriales, avec une ingestion fiable à très grande échelle.</span>
+  </article>
+  <article class="metric">
+    <p class="metric-kicker">Zydus · Lakehouse AWS</p>
+    <span class="metric-value">5 <span class="metric-unit">sources/jour</span></span>
+    <span class="metric-label">ingérées pour ~200 $/mois d'infrastructure</span>
+    <span class="metric-detail">API, PostgreSQL, SQLite, Excel, SFTP · 100 % Terraform</span>
     <span class="metric-impact">Pour les équipes métier, avec une facture cloud maîtrisée.</span>
-  </div>
-</div>
-
-<h2 id="realisations">Réalisations métier en production</h2>
-
-<div class="impact-grid">
-  <article class="impact-card">
-    <p class="impact-kicker">France Télévisions · JO 2024</p>
-    <h3>Sous-titrage et traduction des interviews sportives</h3>
-    <p>Mise en production d'un pipeline IA qui transcrit et traduit les interviews en moins de 5 minutes, avec l'extrait vidéo accessible directement aux équipes.</p>
-    <p class="impact-who"><strong>Pour qui :</strong> les documentalistes et les journalistes.</p>
-  </article>
-  <article class="impact-card">
-    <p class="impact-kicker">Airbus · FinOps</p>
-    <h3>Réduction durable des coûts de la plateforme Skywise</h3>
-    <p>Identification des surcoûts avec PySpark et SQL, puis accompagnement des équipes projet dans la mise en œuvre des optimisations : 1,1 M$ économisés sur l'année.</p>
-    <p class="impact-who"><strong>Pour qui :</strong> la direction comme les équipes projet, qui gagnent en autonomie sur leurs coûts.</p>
-  </article>
-  <article class="impact-card">
-    <p class="impact-kicker">IB2 · AVEVA PI System</p>
-    <h3>Supervision temps réel de l'usine de bauxite en Chine</h3>
-    <p>Remise en service du pipeline d'ingestion et administration de la plateforme : 1 600 capteurs suivis de l'usine jusqu'aux équipes en Europe.</p>
-    <p class="impact-who"><strong>Pour qui :</strong> les ingénieurs procédés, le responsable de production et le comité de direction.</p>
   </article>
 </div>
 
@@ -180,8 +175,8 @@ J'interviens comme **référent technique** : choix d'architecture, industrialis
     <li>Responsable de la production de Media Cloud AI : <strong>1 000 workflows/jour</strong> et <strong>100 utilisateurs</strong>.</li>
     <li>Maîtrise des coûts cloud AWS (Terraform, EKS, GPU T4) via auto-scaling EC2, lifecycle policies S3, centralisation des logs (Fluent Bit / Elasticsearch), monitoring CloudWatch et sécurisation des secrets (Vault).</li>
     <li>Migration du cluster Kubernetes on-premise vers AWS EKS en 3 mois, sans interruption de service : 10 nœuds, 30 microservices et de nombreuses bases de données.</li>
-    <li>Transcription et traduction des interviews sportives des JO 2024, avec un résultat en 5 minutes maximum pour des interviews de 20 à 40 minutes.</li>
-    <li>Traitement de 500 To de contenus TV pour Perfect Memory avec AWS Lambda et S3, en ingestion idempotente.</li>
+    <li>Transcription et traduction des interviews sportives des JO 2024, soit 25 h de sous-titrage générées par jour, avec un résultat en 5 minutes maximum pour des interviews de 20 à 40 minutes.</li>
+    <li>Traitement de 1 pétaoctet de contenus TV pour Perfect Memory avec AWS Lambda et S3, en ingestion idempotente.</li>
   </ul>
   <p class="tags">
     <span class="tag">AWS</span>

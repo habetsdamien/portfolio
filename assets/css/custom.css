@@ -291,6 +291,15 @@ strong {
   box-shadow: var(--shadow-sm);
 }
 
+.content .metric-kicker {
+  margin: 0 0 6px;
+  color: var(--accent-dark);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
 .metric-value {
   display: block;
   color: var(--accent-dark);
@@ -298,6 +307,12 @@ strong {
   font-weight: 800;
   line-height: 1.15;
   letter-spacing: -0.03em;
+}
+
+.metric-unit {
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0;
 }
 
 .metric-label {
@@ -327,57 +342,10 @@ strong {
   line-height: 1.45;
 }
 
-.section-intro {
+.content .section-intro {
   max-width: 62ch;
   margin: -0.3rem 0 0;
   color: var(--muted);
-}
-
-.impact-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
-}
-
-.impact-card {
-  padding: 18px 20px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-top: 3px solid var(--accent);
-  border-radius: var(--radius);
-  box-shadow: var(--shadow-sm);
-}
-
-.impact-kicker {
-  margin: 0 0 6px;
-  color: var(--accent-dark);
-  font-size: 0.7rem;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.impact-card h3 {
-  margin: 0 0 8px;
-  font-size: 1rem;
-}
-
-.impact-card p {
-  margin: 0 0 10px;
-  color: var(--muted);
-  font-size: 0.9rem;
-  line-height: 1.6;
-}
-
-.impact-who {
-  margin: 0 !important;
-  padding-top: 10px;
-  border-top: 1px solid var(--border);
-  font-size: 0.82rem !important;
-}
-
-.impact-who strong {
-  color: var(--accent-dark);
 }
 
 .btn {
@@ -755,7 +723,6 @@ strong {
   }
 
   .metrics,
-  .impact-grid,
   .skills,
   .leadership-grid,
   .two-col,
@@ -838,17 +805,12 @@ strong {
 
   .mission,
   .metric,
-  .impact-card,
   .skill-card,
   .leadership-item,
   .cert-card,
   .contact-card {
     box-shadow: none;
     break-inside: avoid;
-  }
-
-  .impact-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .cert-card {
