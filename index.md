@@ -252,19 +252,19 @@ title: "Senior Data Engineer & Cloud Engineer"
 
 <div class="leadership-grid">
   <div class="leadership-item">
-    <h3>Mentorat & formation</h3>
+    <h3>1. Mentorat & formation</h3>
     <p>Encadrement de 3 Data Engineers juniors, formation de 2 collaborateurs et création d'une formation interne « Software Engineer » pour 100 consultants.</p>
   </div>
   <div class="leadership-item">
-    <h3>Avant-vente</h3>
+    <h3>2. Avant-vente</h3>
     <p>2 avant-ventes clients, avec présentation des références.</p>
   </div>
   <div class="leadership-item">
-    <h3>Recrutement</h3>
+    <h3>3. Recrutement</h3>
     <p>4 entretiens techniques menés au nom de la Direction technique : 2 embauches et 2 refus.</p>
   </div>
   <div class="leadership-item">
-    <h3>Pilotage d'équipe</h3>
+    <h3>4. Pilotage d'équipe</h3>
     <p>Réunions et daily meetings, gestion du backlog, découpage des tâches, arbitrages, décisions d'architecture et transmission des connaissances.</p>
   </div>
 </div>
