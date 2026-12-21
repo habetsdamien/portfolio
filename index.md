@@ -23,42 +23,48 @@ title: "Senior Data Engineer & Cloud Platform Engineer"
     <span class="metric-value">1,1 M$</span>
     <span class="metric-label">économisés par an</span>
     <span class="metric-detail">Objectif : Faire des économies sans ralentir les équipes.</span>
-    <span class="metric-impact">Pour la direction et les équipes projet, qui repartent avec les bons réflexes FinOps.</span>
+    <span class="metric-detail">Pour qui : la direction et les équipes projet, qui repartent avec les bons réflexes FinOps.</span>
+    <span class="metric-expertise">Expertise : FinOps sur Skywise</span>
   </article>
   <article class="metric">
     <p class="metric-kicker">IB2 Bauxite</p>
     <span class="metric-value">1 600 capteurs</span>
     <span class="metric-label">supervisés en temps réel</span>
     <span class="metric-detail">Objectif : Suivre la performance de l'usine en direct.</span>
-    <span class="metric-impact">Pour les ingénieurs procédés, le responsable de production et le comité de direction.</span>
+    <span class="metric-detail">Pour qui : les ingénieurs procédés, le responsable de production et le comité de direction.</span>
+    <span class="metric-expertise">Expertise : Data engineering temps réel</span>
   </article>
   <article class="metric">
     <p class="metric-kicker">Jeux Olympiques 2024</p>
     <span class="metric-value">750 heures/mois</span>
     <span class="metric-label">de sous-titrage générées</span>
     <span class="metric-detail">Objectif : Faciliter la recherche dans les interviews sportives.</span>
-    <span class="metric-impact">Pour les documentalistes et les journalistes, avec l'extrait vidéo accessible directement.</span>
+    <span class="metric-detail">Pour qui : les documentalistes et les journalistes, avec l'extrait vidéo accessible directement.</span>
+    <span class="metric-expertise">Expertise : IA & recherche vidéo</span>
   </article>
   <article class="metric">
     <p class="metric-kicker">Media Cloud AI</p>
     <span class="metric-value">1 000 workflows IA/jour</span>
     <span class="metric-label">traités en production</span>
     <span class="metric-detail">Objectif : Enrichir les programmes avec de l'IA. (vignettes, segmentation, ...)</span>
-    <span class="metric-impact">Pour les journalistes et documentalistes, dont le sous-titrage des JO 2024.</span>
+    <span class="metric-detail">Pour qui : les journalistes et documentalistes, dont le sous-titrage des JO 2024.</span>
+    <span class="metric-expertise">Expertise : SRE & production IA</span>
   </article>
   <article class="metric">
     <p class="metric-kicker">France Télévisions · Perfect Memory</p>
     <span class="metric-value">1 pétaoctet</span>
     <span class="metric-label">de contenus TV traités</span>
     <span class="metric-detail">Objectif : Répertorier tous les programmes TV dans Perfect Memory.</span>
-    <span class="metric-impact">Pour les équipes éditoriales, avec une ingestion fiable à très grande échelle.</span>
+    <span class="metric-detail">Pour qui : les équipes éditoriales, avec une ingestion fiable à très grande échelle.</span>
+    <span class="metric-expertise">Expertise : Ingestion massive AWS</span>
   </article>
   <article class="metric">
     <p class="metric-kicker">Zydus · Lakehouse AWS</p>
     <span class="metric-value">5 sources/jour</span>
     <span class="metric-label">ingérées pour 200 $/mois d'infrastructure</span>
     <span class="metric-detail">Objectif : Identifier les médicaments génériques en tension.</span>
-    <span class="metric-impact">Pour les équipes métier, avec une facture cloud maîtrisée.</span>
+    <span class="metric-detail">Pour qui : les équipes métier, avec une facture cloud maîtrisée.</span>
+    <span class="metric-expertise">Expertise : Lakehouse AWS</span>
   </article>
 </div>
 
@@ -223,27 +229,27 @@ J'interviens comme référent technique : choix d'architecture, industrialisatio
 
 <div class="skills">
   <div class="skill-card">
-    <h3>Data engineering</h3>
+    <h3>1. Data engineering</h3>
     <p>Python, SQL, PySpark / Spark, Spark UI, Polars, ETL, streaming, Data Model, Star Schema, architecture médaillon, ingestion idempotente.</p>
   </div>
   <div class="skill-card">
-    <h3>Cloud & infrastructure</h3>
+    <h3>2. Cloud & infrastructure</h3>
     <p>AWS (Glue, Lambda, S3, EKS, EC2, CloudWatch), Azure (IoT Hub, Azure Data Explorer, Functions, Managed Grafana), Terraform, Kubernetes, Docker, Ansible, AWX, HashiCorp Vault, GPU T4.</p>
   </div>
   <div class="skill-card">
-    <h3>Plateformes data</h3>
+    <h3>3. Plateformes data</h3>
     <p>Databricks, Palantir Foundry / Skywise, Apache Iceberg, dbt, Power BI, AVEVA PI System.</p>
   </div>
   <div class="skill-card">
-    <h3>Développement</h3>
+    <h3>4. Développement</h3>
     <p>FastAPI, SQLAlchemy, boto3, PyIceberg, PostgreSQL, SQLite, Odoo, PowerShell.</p>
   </div>
   <div class="skill-card">
-    <h3>Production & qualité</h3>
+    <h3>5. Production & qualité</h3>
     <p>CI/CD (GitLab CI, GitHub Actions, Bitbucket), tests unitaires et d'intégration, supervision, alerting, SLA, FinOps, optimisation des coûts cloud.</p>
   </div>
   <div class="skill-card">
-    <h3>Langues</h3>
+    <h3>6. Langues</h3>
     <p>Français natif · Anglais C1.</p>
   </div>
 </div>
