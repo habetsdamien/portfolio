@@ -1,13 +1,11 @@
 ---
 layout: default
-title: "Senior Data Engineer & Cloud Platform Engineer"
+title: "Senior Data Engineer & Cloud Engineer"
 ---
 
-<div class="hero">
+<div class="hero" id="profil">
   <p class="lead">
-    Data & Cloud Platform Engineer senior, 7 ans d'expérience en ingénierie logicielle et data,
-    dont 4 ans chez MP Data. J'interviens de l'architecture au run, avec un cap clair :
-    fiabilité, maîtrise des coûts et création de valeur.
+    Data & Cloud Platform Engineer senior avec 7 ans d'expérience en ingénierie logicielle et data, dont 4 en data engineering. Je conçois des data plateformes. Au service de mon client je les mets en production avec un souci constant de fiabilité et de maîtrise des coûts. Référent technique sur l'architecture et l'industrialisation, j'accompagne aussi les équipes par le mentorat et la formation. Je recherche un rôle de référent technique sur des plateformes data à forts enjeux.
   </p>
   <div class="hero-actions">
     <a class="btn btn-primary" href="{{ '/cv/' | relative_url }}">Voir le CV complet</a>
@@ -67,12 +65,6 @@ title: "Senior Data Engineer & Cloud Platform Engineer"
     <span class="metric-detail">Expertise : AWS</span>
   </article>
 </div>
-
-<h2 id="profil">Profil</h2>
-
-Data & Cloud Platform Engineer senior avec 7 ans d'expérience en ingénierie logicielle et data, dont 4 ans chez MP Data. Spécialisé dans la conception, la mise en production et l'optimisation de plateformes data et cloud, de l'architecture au run.
-
-J'interviens comme référent technique : choix d'architecture, industrialisation, mentorat et formation. Mon objectif : livrer des plateformes fiables, sobres et utiles au métier.
 
 <h2 id="experience">Expérience</h2>
 
