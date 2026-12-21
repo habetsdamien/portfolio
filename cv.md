@@ -22,42 +22,42 @@ Data & Cloud Platform Engineer senior avec **7 ans d'expérience** en ingénieri
     <p class="metric-kicker">Airbus · FinOps</p>
     <span class="metric-value">1,1 <span class="metric-unit">M$</span></span>
     <span class="metric-label">économisés par an</span>
-    <span class="metric-detail"><strong>Objectif :</strong> faire des économies sans ralentir les équipes.</span>
+    <span class="metric-detail">Objectif : faire des économies sans ralentir les équipes.</span>
     <span class="metric-impact">Pour la direction et les équipes projet, qui repartent avec les bons réflexes FinOps.</span>
   </article>
   <article class="metric">
     <p class="metric-kicker">IB2 Bauxite · AVEVA PI System</p>
     <span class="metric-value">1 600 <span class="metric-unit">capteurs</span></span>
     <span class="metric-label">supervisés en temps réel</span>
-    <span class="metric-detail"><strong>Objectif :</strong> suivre l'usine en direct, comme un tableau de bord géant.</span>
+    <span class="metric-detail">Objectif : Suivre la performance de l'usine en direct.</span>
     <span class="metric-impact">Pour les ingénieurs procédés, le responsable de production et le comité de direction.</span>
+  </article>
+  <article class="metric">
+    <p class="metric-kicker">France Télévisions · Jeux Olympiques 2024</p>
+    <span class="metric-value">750 <span class="metric-unit">heures/mois</span></span>
+    <span class="metric-label">de sous-titrage générées</span>
+    <span class="metric-detail">Objectif : Faciliter la recherche dans les interviews sportives.</span>
+    <span class="metric-impact">Pour les documentalistes et les journalistes, avec l'extrait vidéo accessible directement.</span>
   </article>
   <article class="metric">
     <p class="metric-kicker">France Télévisions · Media Cloud AI</p>
     <span class="metric-value">1 000 <span class="metric-unit">workflows IA/jour</span></span>
     <span class="metric-label">traités en production</span>
-    <span class="metric-detail"><strong>Objectif :</strong> produire chaque jour les contenus dont les équipes ont besoin, sans temps mort.</span>
+    <span class="metric-detail">Objectif : Enrichir les programmes avec de l'IA. (vignettes, segmentation, ...)</span>
     <span class="metric-impact">Pour les journalistes et documentalistes, dont le sous-titrage des JO 2024.</span>
-  </article>
-  <article class="metric">
-    <p class="metric-kicker">France Télévisions · JO 2024</p>
-    <span class="metric-value">750 <span class="metric-unit">heures/mois</span></span>
-    <span class="metric-label">de sous-titrage générées</span>
-    <span class="metric-detail"><strong>Objectif :</strong> rendre chaque interview compréhensible par tous, en quelques minutes.</span>
-    <span class="metric-impact">Pour les documentalistes et les journalistes, avec l'extrait vidéo accessible directement.</span>
   </article>
   <article class="metric">
     <p class="metric-kicker">France Télévisions · Perfect Memory</p>
     <span class="metric-value">1 <span class="metric-unit">pétaoctet</span></span>
     <span class="metric-label">de contenus TV traités</span>
-    <span class="metric-detail"><strong>Objectif :</strong> garder des montagnes de vidéos et les retrouver facilement.</span>
+    <span class="metric-detail">Objectif : Répertorier tous les programmes TV dans Perfect Memory.</span>
     <span class="metric-impact">Pour les équipes éditoriales, avec une ingestion fiable à très grande échelle.</span>
   </article>
   <article class="metric">
     <p class="metric-kicker">Zydus · Lakehouse AWS</p>
     <span class="metric-value">5 <span class="metric-unit">sources/jour</span></span>
     <span class="metric-label">ingérées pour 200 $/mois d'infrastructure</span>
-    <span class="metric-detail"><strong>Objectif :</strong> rassembler toutes les données de l'entreprise au même endroit, pour presque rien.</span>
+    <span class="metric-detail">Objectif : Identifier les médicaments génériques en tension.</span>
     <span class="metric-impact">Pour les équipes métier, avec une facture cloud maîtrisée.</span>
   </article>
 </div>

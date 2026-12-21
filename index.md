@@ -52,7 +52,7 @@ title: "Senior Data Engineer & Cloud Platform Engineer"
     <p class="metric-kicker">France Télévisions · Perfect Memory</p>
     <span class="metric-value">1 <span class="metric-unit">pétaoctet</span></span>
     <span class="metric-label">de contenus TV traités</span>
-    <span class="metric-detail">Objectif : Répertorier tous les programmes TV dans Perfect Memorry.</span>
+    <span class="metric-detail">Objectif : Répertorier tous les programmes TV dans Perfect Memory.</span>
     <span class="metric-impact">Pour les équipes éditoriales, avec une ingestion fiable à très grande échelle.</span>
   </article>
   <article class="metric">
