@@ -59,7 +59,7 @@ title: "Senior Data Engineer & Cloud Platform Engineer"
     <span class="metric-detail">Expertise : AWS</span>
   </article>
   <article class="metric">
-    <p class="metric-kicker">Zydus · Lakehouse AWS</p>
+    <p class="metric-kicker">Zydus</p>
     <span class="metric-value">5 sources/jour</span>
     <span class="metric-label">ingérées pour 200 $/mois d'infrastructure</span>
     <span class="metric-detail">Objectif : Identifier les médicaments génériques en tension.</span>
