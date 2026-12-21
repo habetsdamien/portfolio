@@ -70,7 +70,7 @@ title: "Senior Data Engineer & Cloud Engineer"
 
 <div class="company">
   <div class="company-head">
-    <h3>MP Data <span>· Data Engineer</span></h3>
+    <h3>MP Data · Data Engineer</h3>
     <span class="period">Janvier 2023 – aujourd'hui · Paris</span>
   </div>
   <p class="company-intro">Missions successives pour des clients en aéronautique, média, pharmaceutique et énergie.</p>
