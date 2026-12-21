@@ -316,6 +316,70 @@ strong {
   font-size: 0.78rem;
 }
 
+.metric-impact {
+  display: block;
+  margin-top: 10px;
+  padding-top: 9px;
+  border-top: 1px solid var(--border);
+  color: var(--accent-dark);
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.section-intro {
+  max-width: 62ch;
+  margin: -0.3rem 0 0;
+  color: var(--muted);
+}
+
+.impact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.impact-card {
+  padding: 18px 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--accent);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+
+.impact-kicker {
+  margin: 0 0 6px;
+  color: var(--accent-dark);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.impact-card h3 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+}
+
+.impact-card p {
+  margin: 0 0 10px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.impact-who {
+  margin: 0 !important;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  font-size: 0.82rem !important;
+}
+
+.impact-who strong {
+  color: var(--accent-dark);
+}
+
 .btn {
   display: inline-flex;
   align-items: center;
@@ -420,6 +484,30 @@ strong {
   font-size: 0.8rem;
 }
 
+.mission-result {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+  margin: 0 0 0.9rem;
+  padding: 8px 12px;
+  background: #f0fdfa;
+  border-left: 3px solid var(--accent);
+  border-radius: 0 8px 8px 0;
+  color: var(--text);
+  font-size: 0.88rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.mission-result span {
+  color: var(--accent-dark);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
 .mission ul {
   margin-bottom: 0.85rem;
 }
@@ -502,6 +590,62 @@ strong {
   margin-top: 2px;
   color: var(--muted);
   font-size: 0.8rem;
+}
+
+.cert-grid {
+  display: grid;
+  gap: 10px;
+}
+
+.cert-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  color: var(--text);
+}
+
+.cert-card:hover,
+.cert-card:focus {
+  border-color: var(--accent);
+  color: var(--text);
+}
+
+.cert-card img {
+  flex-shrink: 0;
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+}
+
+.cert-body {
+  display: block;
+  min-width: 0;
+}
+
+.cert-body strong {
+  display: block;
+  font-size: 0.9rem;
+  line-height: 1.35;
+}
+
+.cert-meta {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted);
+  font-size: 0.76rem;
+}
+
+.cert-link {
+  display: inline-block;
+  margin-top: 4px;
+  color: var(--accent);
+  font-size: 0.76rem;
+  font-weight: 700;
 }
 
 .contact-card {
@@ -611,6 +755,7 @@ strong {
   }
 
   .metrics,
+  .impact-grid,
   .skills,
   .leadership-grid,
   .two-col,
@@ -693,11 +838,26 @@ strong {
 
   .mission,
   .metric,
+  .impact-card,
   .skill-card,
   .leadership-item,
+  .cert-card,
   .contact-card {
     box-shadow: none;
     break-inside: avoid;
+  }
+
+  .impact-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .cert-card {
+    padding: 8px 10px;
+  }
+
+  .cert-card img {
+    width: 44px;
+    height: 44px;
   }
 
   .contact-card {

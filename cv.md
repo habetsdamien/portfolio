@@ -19,24 +19,28 @@ Data & Cloud Platform Engineer senior avec **7 ans d'expérience** en ingénieri
 
 <div class="metrics">
   <div class="metric">
-    <span class="metric-value">90 k$</span>
-    <span class="metric-label">économisés par mois chez Airbus</span>
-    <span class="metric-detail">1,1 M$ annualisés</span>
+    <span class="metric-value">1,1 M$</span>
+    <span class="metric-label">économisés par an chez Airbus</span>
+    <span class="metric-detail">90 k$/mois sur Skywise · 10 responsables de projets impliqués</span>
+    <span class="metric-impact">Pour la direction et les équipes projet, qui repartent avec les bons réflexes FinOps.</span>
+  </div>
+  <div class="metric">
+    <span class="metric-value">1 000</span>
+    <span class="metric-label">workflows IA traités chaque jour</span>
+    <span class="metric-detail">Media Cloud AI · France Télévisions · 100 utilisateurs</span>
+    <span class="metric-impact">Pour les journalistes et documentalistes, dont le sous-titrage des JO 2024.</span>
   </div>
   <div class="metric">
     <span class="metric-value">1 600</span>
-    <span class="metric-label">capteurs industriels temps réel</span>
-    <span class="metric-detail">IB2 Bauxite · AVEVA PI System</span>
+    <span class="metric-label">capteurs industriels supervisés en temps réel</span>
+    <span class="metric-detail">IB2 Bauxite · AVEVA PI System · Chine–Europe</span>
+    <span class="metric-impact">Pour les ingénieurs procédés, le responsable de production et le comité de direction.</span>
   </div>
   <div class="metric">
-    <span class="metric-value">SLA &gt; 99 %</span>
-    <span class="metric-label">Media Cloud AI en production</span>
-    <span class="metric-detail">1 000 workflows/jour · 100 utilisateurs</span>
-  </div>
-  <div class="metric">
-    <span class="metric-value">200 $</span>
-    <span class="metric-label">par mois de coût d'infrastructure</span>
+    <span class="metric-value">5</span>
+    <span class="metric-label">sources ingérées chaque jour pour ~200 $/mois</span>
     <span class="metric-detail">Lakehouse AWS Zydus · 100 % Terraform</span>
+    <span class="metric-impact">Pour les équipes métier, avec une facture cloud maîtrisée.</span>
   </div>
 </div>
 
@@ -87,7 +91,7 @@ Data & Cloud Platform Engineer senior avec **7 ans d'expérience** en ingénieri
     </div>
     <span class="period">Septembre 2026 – aujourd'hui</span>
   </div>
-  <p>Ingénierie de données industrielles temps réel (1 600 capteurs : pression, température, débit) et synchronisation inter-sites Chine–Europe pour les ingénieurs procédé.</p>
+  <p class="mission-result"><span>Résultat</span> 1 600 capteurs temps réel supervisés, de l'usine chinoise jusqu'aux équipes en Europe.</p>
   <ul>
     <li>Remettre en service le pipeline d'ingestion temps réel (OPC UA via Edge Data Store vers PI Data Archive) : configuration des fréquences d'acquisition, filtrage anti-bruit, compression/déviation et typage des grandeurs physiques (continues vs discrètes).</li>
     <li>Modéliser l'usine de raffinage dans Asset Framework (templatisation des Assets et calculs d'analyses) et concevoir les vues PI Vision ainsi que le reporting quotidien de KPI exporté via webhook Teams.</li>
@@ -110,7 +114,7 @@ Data & Cloud Platform Engineer senior avec **7 ans d'expérience** en ingénieri
     </div>
     <span class="period">Mars – Septembre 2026</span>
   </div>
-  <p>Pilotage de la stratégie FinOps Cloud pour réduire les coûts de plateforme générés par les cas d'usage métiers.</p>
+  <p class="mission-result"><span>Résultat</span> 1,1 M$ économisés sur l'année, avec 10 responsables de projets embarqués.</p>
   <ul>
     <li>Analyser les coûts cloud et piloter les optimisations avec PySpark et SQL : <strong>90 k$/mois d'économies</strong> générées sur la mission, soit plus de 1,1 M$ annualisés.</li>
     <li>Accompagner 10 responsables de projets dans la mise en œuvre des optimisations et la réalisation des gains.</li>
@@ -135,7 +139,7 @@ Data & Cloud Platform Engineer senior avec **7 ans d'expérience** en ingénieri
     </div>
     <span class="period">Septembre 2025 – Février 2026</span>
   </div>
-  <p>Lakehouse AWS 100 % Terraform pour un laboratoire pharmaceutique, mené en autonomie de l'architecture à la présentation client.</p>
+  <p class="mission-result"><span>Résultat</span> 5 sources ingérées chaque jour pour environ 200 $/mois d'infrastructure.</p>
   <ul>
     <li>Définir l'architecture, de l'ingestion aux tables de restitution, et être l'interlocuteur privilégié du client.</li>
     <li>Concevoir l'ingestion quotidienne de 5 sources hétérogènes (API, PostgreSQL, SQLite, Excel, SFTP) avec AWS Glue, Lambda et des connecteurs Python PyIceberg idempotents.</li>
@@ -161,7 +165,7 @@ Data & Cloud Platform Engineer senior avec **7 ans d'expérience** en ingénieri
     </div>
     <span class="period">Janvier – Juin 2025</span>
   </div>
-  <p>Pipeline de streaming temps réel des données de capteurs solaires vers Databricks.</p>
+  <p class="mission-result"><span>Résultat</span> Une collecte temps réel fiabilisée, de l'ingestion IoT jusqu'à l'API de production.</p>
   <ul>
     <li>Concevoir l'ingestion temps réel des capteurs solaires (Azure IoT Hub, Data Explorer) et les transformations médaillon sous Databricks (PySpark, Auto Loader) pour fiabiliser la collecte continue.</li>
     <li>Développer des Azure Functions Python et une API FastAPI sur PostgreSQL pour exposer les données de production en temps réel.</li>
@@ -185,11 +189,11 @@ Data & Cloud Platform Engineer senior avec **7 ans d'expérience** en ingénieri
     </div>
     <span class="period">Janvier 2023 – Décembre 2024</span>
   </div>
-  <p>Responsable de la production de Media Cloud AI : 1 000 workflows/jour, 100 utilisateurs, SLA > 99 %.</p>
+  <p class="mission-result"><span>Résultat</span> 1 000 workflows IA par jour pour 100 utilisateurs, dont le sous-titrage des JO 2024 en moins de 5 minutes.</p>
   <ul>
-    <li>Garantir un SLA > 99 % sur la mise en production d'IA pour Media Cloud AI (produit phare de France Télévisions) et maîtriser les coûts cloud sur AWS (Terraform, EKS, GPU T4) via l'auto-scaling EC2, les lifecycle policies S3, la centralisation des logs (Fluent Bit / Elasticsearch), le monitoring CloudWatch et la sécurisation des secrets (Vault).</li>
+    <li>Piloter la production de Media Cloud AI (produit phare de France Télévisions) : 1 000 workflows/jour, 100 utilisateurs, et maîtrise des coûts cloud sur AWS (Terraform, EKS, GPU T4) via l'auto-scaling EC2, les lifecycle policies S3, la centralisation des logs (Fluent Bit / Elasticsearch), le monitoring CloudWatch et la sécurisation des secrets (Vault).</li>
     <li>Migrer le cluster Kubernetes on-premise vers AWS EKS en 3 mois, sans interruption de service : 10 nœuds, 30 microservices et de nombreuses bases de données.</li>
-    <li>Piloter en binôme avec un junior, en rôle de Product Owner, la transcription et la traduction des interviews sportives des JO 2024 : interviews de 20 à 40 minutes, résultat en 5 minutes maximum grâce au GPU, pour 10 utilisateurs.</li>
+    <li>Piloter en rôle de Product Owner la transcription et la traduction des interviews sportives des JO 2024 : interviews de 20 à 40 minutes, résultat en 5 minutes maximum grâce au GPU, pour 10 utilisateurs.</li>
     <li>Traiter 500 To de contenus TV pour le projet Perfect Memory avec AWS Lambda et S3, en ingestion idempotente.</li>
     <li>Automatiser le déploiement des nœuds Kubernetes avec AWX et Ansible.</li>
   </ul>
@@ -268,16 +272,24 @@ Data & Cloud Platform Engineer senior avec **7 ans d'expérience** en ingénieri
   </div>
   <div>
     <h3>Certifications</h3>
-    <ul class="clean-list">
-      <li>
-        <strong>AWS Solutions Architect – Associate</strong>
-        <span>2025 · Badge Credly</span>
-      </li>
-      <li>
-        <strong>Databricks Data Engineer Associate</strong>
-        <span>2025 · Badge Databricks</span>
-      </li>
-    </ul>
+    <div class="cert-grid">
+      <a class="cert-card" href="https://www.credly.com/badges/ab8aec61-4416-426d-a5d5-9a8daa966601" target="_blank" rel="noopener">
+        <img src="{{ '/images/badges/aws-solutions-architect-associate.png' | relative_url }}" alt="Badge AWS Certified Solutions Architect – Associate" loading="lazy">
+        <span class="cert-body">
+          <strong>AWS Certified Solutions Architect – Associate</strong>
+          <span class="cert-meta">Amazon Web Services · 2025 · valide jusqu'en 2028</span>
+          <span class="cert-link">Vérifier le badge →</span>
+        </span>
+      </a>
+      <a class="cert-card" href="https://credentials.databricks.com/666cf6c4-edf8-427f-8199-f632b300f29d" target="_blank" rel="noopener">
+        <img src="{{ '/images/badges/databricks-data-engineer-associate.png' | relative_url }}" alt="Badge Databricks Certified Data Engineer Associate" loading="lazy">
+        <span class="cert-body">
+          <strong>Databricks Certified Data Engineer Associate</strong>
+          <span class="cert-meta">Databricks Academy · 2025 · valide jusqu'en 2027</span>
+          <span class="cert-link">Vérifier le badge →</span>
+        </span>
+      </a>
+    </div>
   </div>
 </div>
 
