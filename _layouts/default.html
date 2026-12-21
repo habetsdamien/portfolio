@@ -1,11 +1,54 @@
+{%- assign is_en = false -%}
+{%- if page.lang == 'en-US' -%}{%- assign is_en = true -%}{%- endif -%}
+{%- assign home = '/' -%}
+{%- if is_en -%}{%- assign home = '/en/' -%}{%- endif -%}
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: 'fr-FR' }}">
+<html lang="{{ page.lang | default: site.lang | default: 'fr-FR' }}">
 <head>
    <meta charset="UTF-8">
    <meta http-equiv="X-UA-Compatible" content="IE=edge">
    <meta name="viewport" content="width=device-width, initial-scale=1">
    <meta name="theme-color" content="#0f766e">
    {% seo %}
+   {%- if page.translation %}
+   <link rel="alternate" hreflang="{{ page.lang | default: site.lang | split: '-' | first }}" href="{{ page.url | absolute_url }}">
+   <link rel="alternate" hreflang="{{ page.translation_lang }}" href="{{ page.translation | absolute_url }}">
+   {%- endif %}
+   <script type="application/ld+json">
+   {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": {{ site.author | jsonify }},
+      "jobTitle": {{ site.tagline | jsonify }},
+      "url": {{ '/' | absolute_url | jsonify }},
+      "address": {
+         "@type": "PostalAddress",
+         "addressLocality": "Paris",
+         "addressCountry": "FR"
+      },
+      "alumniOf": {
+         "@type": "CollegeOrUniversity",
+         "name": "IMT Nord Europe (Mines de Douai)"
+      },
+      "sameAs": [
+         {{ site.linkedin | jsonify }},
+         {{ site.github_url | jsonify }}
+      ],
+      "knowsAbout": [
+         "Data engineering",
+         "Cloud engineering",
+         "AWS",
+         "Azure",
+         "Databricks",
+         "Palantir Foundry",
+         "Terraform",
+         "Kubernetes",
+         "Apache Iceberg",
+         "dbt",
+         "FinOps"
+      ]
+   }
+   </script>
    <link rel="icon" type="image/svg+xml" href="{{ '/assets/favicon.svg' | relative_url }}">
    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
    <link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
@@ -15,36 +58,40 @@
       <aside class="sidebar">
          <header>
             {% if site.logo %}
-            <img class="avatar" src="{{ site.logo | relative_url }}" alt="Monogramme de {{ site.title }}" />
+            <img class="avatar" src="{{ site.logo | relative_url }}" alt="{% if is_en %}Monogram of{% else %}Monogramme de{% endif %} {{ site.title }}" />
             {% endif %}
-            <h1><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
+            <h1><a href="{{ home | relative_url }}">{{ site.title }}</a></h1>
             <p class="tagline">{{ site.tagline }}</p>
             <p class="location">{{ site.location }}</p>
 
-            <nav class="site-nav" aria-label="Navigation principale">
-               <a href="{{ '/' | relative_url }}#profil">Profil</a>
-               <a href="{{ '/' | relative_url }}#resultats">Résultats</a>
-               <a href="{{ '/' | relative_url }}#experience">Expérience</a>
-               <a href="{{ '/' | relative_url }}#competences">Compétences</a>
-               <a href="{{ '/' | relative_url }}#formation">Formation</a>
-               <a href="{{ '/cv/' | relative_url }}">CV complet</a>
-               <a href="{{ '/' | relative_url }}#contact">Contact</a>
+            <nav class="site-nav" aria-label="{% if is_en %}Main navigation{% else %}Navigation principale{% endif %}">
+               <a href="{{ home | relative_url }}#profil">{% if is_en %}Profile{% else %}Profil{% endif %}</a>
+               <a href="{{ home | relative_url }}#resultats">{% if is_en %}Projects in numbers{% else %}Projets en chiffres{% endif %}</a>
+               <a href="{{ home | relative_url }}#experience">{% if is_en %}Experience{% else %}Expérience{% endif %}</a>
+               <a href="{{ home | relative_url }}#competences">{% if is_en %}Skills{% else %}Compétences{% endif %}</a>
+               <a href="{{ home | relative_url }}#leadership">Leadership</a>
+               <a href="{{ home | relative_url }}#formation">{% if is_en %}Education{% else %}Formation{% endif %}</a>
+               <a href="{{ '/cv/' | relative_url }}">{% if is_en %}Full CV (French){% else %}CV complet{% endif %}</a>
+               <a href="{{ home | relative_url }}#contact">Contact</a>
             </nav>
 
             <div class="header-actions">
-               <a class="btn btn-primary" href="mailto:{{ site.email }}">Me contacter</a>
-               <button class="btn btn-ghost" type="button" onclick="window.print()">Imprimer / PDF</button>
+               <a class="btn btn-primary" href="mailto:{{ site.email }}">{% if is_en %}Contact me{% else %}Me contacter{% endif %}</a>
+               <button class="btn btn-ghost" type="button" onclick="window.print()">{% if is_en %}Print / PDF{% else %}Imprimer / PDF{% endif %}</button>
             </div>
 
             <p class="header-links">
                <a href="{{ site.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>
                <a href="{{ site.github_url }}" target="_blank" rel="noopener">GitHub</a>
+               {%- if page.translation %}
+               <a href="{{ page.translation | relative_url }}" hreflang="{{ page.translation_lang }}" lang="{{ page.translation_lang }}">{% if is_en %}Français{% else %}English{% endif %}</a>
+               {%- endif %}
             </p>
          </header>
 
          <footer>
             <p>© {{ 'now' | date: "%Y" }} {{ site.author | default: site.title }}</p>
-            <p><small>Site personnel · Jekyll & GitHub Pages</small></p>
+            <p><small>{% if is_en %}Personal site{% else %}Site personnel{% endif %} · Jekyll & GitHub Pages</small></p>
          </footer>
       </aside>
 
