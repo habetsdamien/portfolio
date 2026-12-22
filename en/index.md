@@ -23,12 +23,18 @@ translation_lang: fr
 <h2 id="resultats">Key results</h2>
 
 <div class="metrics">
-  <article class="metric"><p class="metric-kicker">Airbus · FinOps</p><span class="metric-value">$1.1M</span> <span class="metric-label">saved per year ($92k/month)</span> <span class="metric-expertise">Cloud cost optimization with PySpark and SQL on Palantir Foundry</span></article>
-  <article class="metric"><p class="metric-kicker">IB2 Bauxite · Real time</p><span class="metric-value">1,600 sensors</span> <span class="metric-label">monitored in real time</span> <span class="metric-expertise">Streaming ingestion and data quality with AVEVA PI System and OPC UA</span></article>
-  <article class="metric"><p class="metric-kicker">France Télévisions · Olympics 2024</p><span class="metric-value">750 hours/month</span> <span class="metric-label">of subtitles generated</span> <span class="metric-expertise">AI models in production on GPU, AWS and Kubernetes</span></article>
-  <article class="metric"><p class="metric-kicker">France Télévisions · Media Cloud AI</p><span class="metric-value">1,000 AI workflows/day</span> <span class="metric-label">in production, SLA &gt; 99%</span> <span class="metric-expertise">Microservices, Kubernetes (EKS), DAGs and SRE</span></article>
-  <article class="metric"><p class="metric-kicker">France Télévisions · Perfect Memory</p><span class="metric-value">1 petabyte</span> <span class="metric-label">of TV content processed</span> <span class="metric-expertise">Idempotent ingestion with AWS Lambda and S3</span></article>
-  <article class="metric"><p class="metric-kicker">Zydus · AWS Lakehouse</p><span class="metric-value">5 sources/day</span> <span class="metric-label">ingested for $200/month of infrastructure</span> <span class="metric-expertise">ETL, Apache Iceberg, dbt and Terraform</span></article>
+  <article class="metric"><p class="metric-kicker">Airbus · FinOps</p><span class="metric-value">$1.1M</span> <span class="metric-label">saved per year ($92k/month)</span>
+    <span class="metric-detail">For: IT leadership and project teams.</span> <span class="metric-expertise">Cloud cost optimization with PySpark and SQL on Palantir Foundry</span></article>
+  <article class="metric"><p class="metric-kicker">IB2 Bauxite · Real time</p><span class="metric-value">1,600 sensors</span> <span class="metric-label">monitored in real time</span>
+    <span class="metric-detail">For: process engineers and the production manager.</span> <span class="metric-expertise">Streaming ingestion and data quality with AVEVA PI System and OPC UA</span></article>
+  <article class="metric"><p class="metric-kicker">France Télévisions · Olympics 2024</p><span class="metric-value">750 hours/month</span> <span class="metric-label">of subtitles generated</span>
+    <span class="metric-detail">For: journalists and video editors.</span> <span class="metric-expertise">AI models in production on GPU, AWS and Kubernetes</span></article>
+  <article class="metric"><p class="metric-kicker">France Télévisions · Media Cloud AI</p><span class="metric-value">1,000 AI workflows/day</span> <span class="metric-label">in production, SLA &gt; 99%</span>
+    <span class="metric-detail">For: editorial teams.</span> <span class="metric-expertise">Microservices, Kubernetes (EKS), DAGs and SRE</span></article>
+  <article class="metric"><p class="metric-kicker">France Télévisions · Perfect Memory</p><span class="metric-value">1 petabyte</span> <span class="metric-label">of TV content processed</span>
+    <span class="metric-detail">For: archivists.</span> <span class="metric-expertise">Idempotent ingestion with AWS Lambda and S3</span></article>
+  <article class="metric"><p class="metric-kicker">Zydus · AWS Lakehouse</p><span class="metric-value">5 sources/day</span> <span class="metric-label">ingested for $200/month of infrastructure</span>
+    <span class="metric-detail">For: business teams.</span> <span class="metric-expertise">ETL, Apache Iceberg, dbt and Terraform</span></article>
 </div>
 
 <h2 id="experience">Experience</h2>
