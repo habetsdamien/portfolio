@@ -12,7 +12,7 @@ translation_lang: fr
 
 <div class="hero">
   <p class="lead">
-    Senior Data Engineer with 7 years of experience in software, platform and data engineering, including 4 years in data engineering at MP Data. I design and run data platforms in production (batch and streaming ETL, lakehouse, data warehouse, data quality, governance, FinOps) on AWS, Azure and Databricks. My Platform Engineer skills (Kubernetes, Terraform, CI/CD) let me deliver reliable pipelines end to end. I am looking for a Senior Data Engineer role or above (Tech Lead).
+    Senior Data Engineer with 7 years of experience in software, platform and data engineering, including 4 years in data engineering at MP Data. I design and run data platforms in production (batch and streaming ETL, lakehouse, data warehouse, data quality, governance, FinOps) on AWS, Azure and Databricks. My Platform Engineer skills (Kubernetes, Terraform, CI/CD) let me deliver reliable pipelines. I am looking for a Senior Data Engineer role or above (Tech Lead).
   </p>
   <div class="hero-actions">
     <a class="btn btn-primary" href="{{ '/cv/' | relative_url }}">Full CV (in French)</a>
