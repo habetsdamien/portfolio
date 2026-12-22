@@ -29,7 +29,7 @@ translation_lang: fr
     <span class="metric-label">saved per year</span>
     <span class="metric-detail">Goal: cut Skywise cloud costs without slowing teams down.</span>
     <span class="metric-detail">For: IT leadership and project teams.</span>
-    <span class="metric-detail">Expertise: FinOps on Skywise</span>
+    <span class="metric-detail">Expertise: FinOps with PySpark</span>
   </article>
   <article class="metric">
     <p class="metric-kicker">IB2 Bauxite</p>
@@ -37,7 +37,7 @@ translation_lang: fr
     <span class="metric-label">monitored in real time</span>
     <span class="metric-detail">Goal: follow plant performance live.</span>
     <span class="metric-detail">For: process engineers and the production manager.</span>
-    <span class="metric-detail">Expertise: PI System</span>
+    <span class="metric-detail">Expertise: Real-time ingestion with PI System</span>
   </article>
   <article class="metric">
     <p class="metric-kicker">France Télévisions · Olympics 2024</p>
@@ -45,7 +45,7 @@ translation_lang: fr
     <span class="metric-label">of subtitles generated</span>
     <span class="metric-detail">Goal: make sports interviews easy to search.</span>
     <span class="metric-detail">For: journalists and video editors.</span>
-    <span class="metric-detail">Expertise: AWS</span>
+    <span class="metric-detail">Expertise: Putting AI models into production</span>
   </article>
   <article class="metric">
     <p class="metric-kicker">France Télévisions · Media Cloud AI</p>
@@ -53,7 +53,7 @@ translation_lang: fr
     <span class="metric-label">run in production</span>
     <span class="metric-detail">Goal: enrich TV programs with AI (thumbnails, segmentation, ...).</span>
     <span class="metric-detail">For: editorial teams.</span>
-    <span class="metric-detail">Expertise: Kubernetes</span>
+    <span class="metric-detail">Expertise: Microservices, Kubernetes (K8S) and DAGs</span>
   </article>
   <article class="metric">
     <p class="metric-kicker">France Télévisions · Perfect Memory</p>
@@ -61,7 +61,7 @@ translation_lang: fr
     <span class="metric-label">of TV content processed</span>
     <span class="metric-detail">Goal: catalog every TV program in Perfect Memory.</span>
     <span class="metric-detail">For: archivists.</span>
-    <span class="metric-detail">Expertise: AWS</span>
+    <span class="metric-detail">Expertise: Idempotent ingestion with AWS Lambda</span>
   </article>
   <article class="metric">
     <p class="metric-kicker">Zydus</p>
@@ -69,7 +69,7 @@ translation_lang: fr
     <span class="metric-label">ingested for $200/month of infrastructure</span>
     <span class="metric-detail">Goal: identify generic drugs under supply pressure.</span>
     <span class="metric-detail">For: business teams.</span>
-    <span class="metric-detail">Expertise: AWS</span>
+    <span class="metric-detail">Expertise: Iceberg lakehouse, 100% Terraform</span>
   </article>
 </div>
 

@@ -24,7 +24,7 @@ Senior Data Engineer avec **7 ans d'expérience** en ingénierie logicielle, pla
     <span class="metric-label">économisés par an</span>
     <span class="metric-detail">Objectif : Faire des économies sans ralentir les équipes.</span>
     <span class="metric-detail">Pour qui : la direction et les équipes projet, qui repartent avec les bons réflexes FinOps.</span>
-    <span class="metric-expertise">Expertise : FinOps sur Skywise</span>
+    <span class="metric-expertise">Expertise : FinOps avec PySpark</span>
   </article>
   <article class="metric">
     <p class="metric-kicker">IB2 Bauxite</p>
@@ -32,7 +32,7 @@ Senior Data Engineer avec **7 ans d'expérience** en ingénierie logicielle, pla
     <span class="metric-label">supervisés en temps réel</span>
     <span class="metric-detail">Objectif : Suivre la performance de l'usine en direct.</span>
     <span class="metric-detail">Pour qui : les ingénieurs procédés, le responsable de production et le comité de direction.</span>
-    <span class="metric-expertise">Expertise : Data engineering temps réel</span>
+    <span class="metric-expertise">Expertise : Ingestion en temps réel avec PI System</span>
   </article>
   <article class="metric">
     <p class="metric-kicker">France Télévisions · JO 2024</p>
@@ -40,7 +40,7 @@ Senior Data Engineer avec **7 ans d'expérience** en ingénierie logicielle, pla
     <span class="metric-label">de sous-titrage générées</span>
     <span class="metric-detail">Objectif : Faciliter la recherche dans les interviews sportives.</span>
     <span class="metric-detail">Pour qui : les documentalistes et les journalistes, avec l'extrait vidéo accessible directement.</span>
-    <span class="metric-expertise">Expertise : IA & recherche vidéo</span>
+    <span class="metric-expertise">Expertise : Mise en production de modèles IA</span>
   </article>
   <article class="metric">
     <p class="metric-kicker">France Télévisions · Media Cloud AI</p>
@@ -48,7 +48,7 @@ Senior Data Engineer avec **7 ans d'expérience** en ingénierie logicielle, pla
     <span class="metric-label">traités en production</span>
     <span class="metric-detail">Objectif : Enrichir les programmes avec de l'IA. (vignettes, segmentation, ...)</span>
     <span class="metric-detail">Pour qui : les journalistes et documentalistes, dont le sous-titrage des JO 2024.</span>
-    <span class="metric-expertise">Expertise : SRE & production IA</span>
+    <span class="metric-expertise">Expertise : Microservices, Kubernetes (K8S) et DAG</span>
   </article>
   <article class="metric">
     <p class="metric-kicker">France Télévisions · Perfect Memory</p>
@@ -56,7 +56,7 @@ Senior Data Engineer avec **7 ans d'expérience** en ingénierie logicielle, pla
     <span class="metric-label">de contenus TV traités</span>
     <span class="metric-detail">Objectif : Répertorier tous les programmes TV dans Perfect Memory.</span>
     <span class="metric-detail">Pour qui : les équipes éditoriales, avec une ingestion fiable à très grande échelle.</span>
-    <span class="metric-expertise">Expertise : Ingestion massive AWS</span>
+    <span class="metric-expertise">Expertise : Ingestion idempotente avec AWS Lambda</span>
   </article>
   <article class="metric">
     <p class="metric-kicker">Zydus · Lakehouse AWS</p>
@@ -64,7 +64,7 @@ Senior Data Engineer avec **7 ans d'expérience** en ingénierie logicielle, pla
     <span class="metric-label">ingérées pour 200 $/mois d'infrastructure</span>
     <span class="metric-detail">Objectif : Identifier les médicaments génériques en tension.</span>
     <span class="metric-detail">Pour qui : les équipes métier, avec une facture cloud maîtrisée.</span>
-    <span class="metric-expertise">Expertise : Lakehouse AWS</span>
+    <span class="metric-expertise">Expertise : Lakehouse Iceberg, Terraform à 100 %</span>
   </article>
 </div>
 

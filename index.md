@@ -26,7 +26,7 @@ translation_lang: en
     <span class="metric-label">économisés par an</span>
     <span class="metric-detail">Objectif : Faire des économies sur Skywise sans ralentir les équipes.</span>
     <span class="metric-detail">Pour qui : la direction IT et les équipes projet.</span>
-    <span class="metric-detail">Expertise : FinOps sur Skywise</span>
+    <span class="metric-detail">Expertise : FinOps avec PySpark</span>
   </article>
   <article class="metric">
     <p class="metric-kicker">IB2 Bauxite</p>
@@ -34,7 +34,7 @@ translation_lang: en
     <span class="metric-label">supervisés en temps réel</span>
     <span class="metric-detail">Objectif : Suivre la performance de l'usine en direct.</span>
     <span class="metric-detail">Pour qui : les ingénieurs procédés et le responsable de production.</span>
-    <span class="metric-detail">Expertise : PI System</span>
+    <span class="metric-detail">Expertise : Ingestion en temps réel avec PI System</span>
   </article>
   <article class="metric">
     <p class="metric-kicker">France Télévisions · JO 2024</p>
@@ -42,7 +42,7 @@ translation_lang: en
     <span class="metric-label">de sous-titrage générées</span>
     <span class="metric-detail">Objectif : Faciliter la recherche dans les interviews sportives.</span>
     <span class="metric-detail">Pour qui : les journalistes et les monteurs</span>
-    <span class="metric-detail">Expertise : AWS</span>
+    <span class="metric-detail">Expertise : Mise en production de modèles IA</span>
   </article>
   <article class="metric">
     <p class="metric-kicker">France Télévisions · Media Cloud AI</p>
@@ -50,7 +50,7 @@ translation_lang: en
     <span class="metric-label">traités en production</span>
     <span class="metric-detail">Objectif : Enrichir les programmes avec de l'IA. (vignettes, segmentation, ...)</span>
     <span class="metric-detail">Pour qui : les équipes éditoriales.</span>
-    <span class="metric-detail">Expertise : Kubernetes</span>
+    <span class="metric-detail">Expertise : Microservices, Kubernetes (K8S) et DAG</span>
   </article>
   <article class="metric">
     <p class="metric-kicker">France Télévisions · Perfect Memory</p>
@@ -58,7 +58,7 @@ translation_lang: en
     <span class="metric-label">de contenus TV traités</span>
     <span class="metric-detail">Objectif : Répertorier tous les programmes TV dans Perfect Memory.</span>
     <span class="metric-detail">Pour qui : les documentalistes.</span>
-    <span class="metric-detail">Expertise : AWS</span>
+    <span class="metric-detail">Expertise : Ingestion idempotente avec AWS Lambda</span>
   </article>
   <article class="metric">
     <p class="metric-kicker">Zydus</p>
@@ -66,7 +66,7 @@ translation_lang: en
     <span class="metric-label">ingérées pour 200 $/mois d'infrastructure</span>
     <span class="metric-detail">Objectif : Identifier les médicaments génériques en tension.</span>
     <span class="metric-detail">Pour qui : les équipes métier.</span>
-    <span class="metric-detail">Expertise : AWS</span>
+    <span class="metric-detail">Expertise : Lakehouse Iceberg, Terraform à 100 %</span>
   </article>
 </div>
 
