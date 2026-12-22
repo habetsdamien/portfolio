@@ -9,3 +9,6 @@ _site/
 
 # local
 local/
+
+# Claude
+CLAUDE.md
