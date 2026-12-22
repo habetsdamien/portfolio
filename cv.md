@@ -13,6 +13,6 @@ permalink: /cv/
 
 <h2 id="profil" class="first">Profil</h2>
 
-Senior Data Engineer avec **7 ans d'expérience** en ingénierie logicielle, plateforme et data, dont **4 ans en data engineering chez MP Data**. Spécialisé dans la conception, la mise en production et l'optimisation (fiabilité, coûts) de plateformes de données : ETL batch et streaming, lakehouse, data warehouse, data quality, gouvernance et FinOps sur AWS, Azure et Databricks. Je recherche un poste de Senior Data Engineer ou plus (Tech Lead).
+Senior Data Engineer avec **7 ans d'expérience** en ingénierie logicielle, plateforme et data, dont **4 ans en data engineering chez MP Data**. Je conçois et mets en production des plateformes de données fiables et économes sur **AWS, Azure et Databricks** : pipelines ETL / ELT batch et streaming, data lakehouse, data warehouse, data quality, gouvernance et FinOps. Référent technique, j'encadre des Data Engineers juniors et porte les décisions d'architecture. Je recherche un poste de **Senior Data Engineer ou Tech Lead Data**.
 
 {% include parcours.html %}
